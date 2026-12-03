@@ -1,3 +1,9 @@
+## Automatic release updates
+
+Production builds now emit `version.json` and embed the same release id in the app. The app checks that file with `cache: 'no-store'` and a unique request URL when opened, when the tab becomes visible/focused, when the browser comes online, and every 60 seconds while visible. When a different release is detected, it automatically loads a fresh page, preserves the selected hash-route stop, then removes its temporary refresh parameters. JavaScript/CSS keep Vite's hashed filenames; local photo URLs also include the release id. Failed or offline checks leave the current page usable. A per-release guard prevents repeated refresh loops. Development mode skips these checks.
+
+GitHub Pages currently responds with `Cache-Control: max-age=600` for HTML. This client-side mechanism cannot retroactively run in pre-existing cached releases that did not contain it, nor can it override GitHub's response headers. Existing pre-fix visitors must receive the update once as their old cache expires. Thereafter, returning visitors use their usual URL; no manually versioned share links are needed. A host with configurable HTTP headers would permit strict `Cache-Control: no-cache` revalidation of every HTML request.
+
 # Presentation update: sourced photographs
 
 The visitor-facing chapter now includes 13 sourced photographs/postcards, rotating carousels, reader-focused historical summaries, and photo-credit galleries. Internal migration notes are retained in `docs/research/` rather than shown to visitors. Every stop's image captions distinguish historical photos, modern views, and contextual imagery. Images are served locally from `public/images/nashville/`.

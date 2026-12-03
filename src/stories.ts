@@ -412,5 +412,5 @@ const content: Stop[] = [
     ]
   }
 ];
-export const stops: Stop[] = content.map(stop=>({...stop,photos:stop.photos.map(photo=>({...photo,src:import.meta.env.BASE_URL+photo.src}))}));
+export const stops: Stop[] = content.map(stop=>({...stop,photos:stop.photos.map(photo=>({...photo,src:import.meta.env.BASE_URL+photo.src+'?v='+__APP_VERSION__}))}));
 
