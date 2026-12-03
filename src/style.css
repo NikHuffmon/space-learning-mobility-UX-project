@@ -109,3 +109,8 @@ button:focus-visible,a:focus-visible,[tabindex]:focus-visible{outline:2px solid 
 /* The title overlay lets map gestures through; its filter remains interactive. */
 .map-theme-label{pointer-events:auto}
 
+
+/* Give a new sub-story a gentle entrance without changing the panel geometry. */
+.chapter-transition{animation:chapter-arrive .4s ease-out both}
+@keyframes chapter-arrive{from{opacity:.4;transform:translateY(5px)}to{opacity:1;transform:translateY(0)}}
+@media(prefers-reduced-motion:reduce){.chapter-transition{animation:none}}
