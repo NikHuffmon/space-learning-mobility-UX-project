@@ -1,0 +1,91 @@
+import { useEffect, useRef, useState } from 'react';
+import L from 'leaflet';
+import { stops } from './stories';
+
+export default function MapView({active, visibleIndices, select, reset}: {active:number; visibleIndices:number[]; select:(i:number)=>void; reset:number}) {
+  const container = useRef<HTMLDivElement>(null);
+  const map = useRef<L.Map | null>(null);
+  const activeRef = useRef(active); activeRef.current = active;
+  const visibleRef=useRef(visibleIndices); visibleRef.current=visibleIndices;
+  const previousSequence=useRef(visibleIndices.join(','));
+  const line=useRef<L.Polyline|null>(null);
+  const selectRef = useRef(select); selectRef.current = select;
+  const redraw = useRef<()=>void>(()=>{});
+  const [tileError,setTileError] = useState(false);
+  useEffect(()=>{
+    if(!container.current)return;
+    const instance=L.map(container.current,{zoomControl:false,scrollWheelZoom:true,maxZoom:19});
+    map.current=instance;
+    const bounds=L.latLngBounds(stops.map(s=>s.coordinates));
+    const overview=bounds.pad(.8);
+    instance.fitBounds(overview);
+    const overviewZoom=()=>Math.min(15,instance.getBoundsZoom(overview));
+    instance.setMinZoom(overviewZoom());
+    L.control.zoom({position:'topright'}).addTo(instance);
+    instance.createPane('storyLabels').style.zIndex='590';
+    L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:19,attribution:'&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'}).on('tileerror',()=>setTileError(true)).addTo(instance);
+    line.current=L.polyline(visibleRef.current.map(i=>stops[i].coordinates),{color:'#1c1c1c',weight:3,opacity:.7,dashArray:'6 9'});
+    const layer=L.layerGroup().addTo(instance);
+    const renderMarkers=()=>{
+      layer.clearLayers();
+      const groups:number[][]=[];
+      if(instance.getZoom()<=instance.getMinZoom())groups.push([...visibleRef.current]);
+      else {
+        // Merge overlapping screen-space circles, including connected groups.
+        visibleRef.current.forEach(i=>{
+          const nearby=groups.filter(group=>group.some(j=>instance.latLngToLayerPoint(stops[i].coordinates).distanceTo(instance.latLngToLayerPoint(stops[j].coordinates))<58));
+          if(!nearby.length)groups.push([i]);
+          else {const joined=[i,...nearby.flat()];nearby.forEach(g=>groups.splice(groups.indexOf(g),1));groups.push(joined.sort((a,b)=>a-b));}
+        });
+      }
+      // Draw the story sequence only when every visible place has its own dot.
+      if(line.current){
+        line.current.setLatLngs(visibleRef.current.map(i=>stops[i].coordinates));
+        if(visibleRef.current.length>1&&groups.every(group=>group.length===1)){
+          if(!instance.hasLayer(line.current))line.current.addTo(instance);
+        }else instance.removeLayer(line.current);
+      }
+      groups.forEach(indices=>{
+        const single=indices.length===1;
+        const center=L.latLngBounds(indices.map(i=>stops[i].coordinates)).getCenter();
+        const label=single?String(indices[0]+1).padStart(2,'0'):indices.length===stops.length?`1–${stops.length}`:indices.length>2?`${indices.length} stops`:indices.map(i=>i+1).join(' / ');
+        const name=single?`Stop ${indices[0]+1}: ${stops[indices[0]].location}`:`Stops ${indices.map(i=>i+1).join(', ')}. Zoom in to explore these places.`;
+        const selected=indices.includes(activeRef.current);
+        const marker=L.marker(center,{keyboard:true,title:name,zIndexOffset:selected?1000:0,icon:L.divIcon({className:`story-marker${single?'':' grouped-marker'}${selected?' selected':''}`,html:`<span>${label}${single?'':'<b aria-hidden="true">+</b>'}</span>`,iconSize:[single?40:72,40],iconAnchor:[single?20:36,20]})}).addTo(layer);
+        marker.bindTooltip(single?`${label} · ${stops[indices[0]].location}`:name,{direction:'top',offset:[0,-22],className:'map-label',pane:'storyLabels'});
+        marker.on('click',()=>{if(single)selectRef.current(indices[0]);else instance.flyTo(center,Math.min(19,instance.getZoom()+1),{duration:matchMedia('(prefers-reduced-motion: reduce)').matches?0:.5});});
+      });
+    };
+    redraw.current=renderMarkers;
+    instance.on('zoomstart',()=>{if(line.current)instance.removeLayer(line.current);});
+    instance.on('zoomend',renderMarkers);
+    renderMarkers();
+    const observer=new ResizeObserver(()=>{
+      const wasOverview=instance.getZoom()<=instance.getMinZoom();
+      const center=instance.getCenter();
+      instance.invalidateSize({pan:false});
+      instance.setMinZoom(overviewZoom());
+      instance.setView(wasOverview?overview.getCenter():center,wasOverview?instance.getMinZoom():instance.getZoom(),{animate:false});
+      renderMarkers();
+    });
+    observer.observe(container.current);
+    return()=>{observer.disconnect();instance.remove();map.current=null;redraw.current=()=>{};};
+  },[]);
+  useEffect(()=>{
+    redraw.current();
+    const sequence=visibleIndices.join(',');
+    if(previousSequence.current!==sequence&&map.current){
+      map.current.stop();
+      if(visibleIndices.length===1)map.current.setView(stops[active].coordinates,17);
+      else map.current.fitBounds(L.latLngBounds(visibleIndices.map(i=>stops[i].coordinates)).pad(.45),{maxZoom:17});
+    }else map.current?.flyTo(stops[active].coordinates,17,{duration:matchMedia('(prefers-reduced-motion: reduce)').matches?0:.8});
+    previousSequence.current=sequence;
+  },[active,visibleIndices]);
+  useEffect(()=>{
+    if(reset<=0||!map.current)return;
+    if(visibleRef.current.length===stops.length)map.current.setView(L.latLngBounds(stops.map(s=>s.coordinates)).getCenter(),map.current.getMinZoom());
+    else if(visibleRef.current.length===1)map.current.setView(stops[visibleRef.current[0]].coordinates,17);
+    else map.current.fitBounds(L.latLngBounds(visibleRef.current.map(i=>stops[i].coordinates)).pad(.45),{maxZoom:17});
+  },[reset]);
+  return <><div className="map" ref={container} aria-label={`Draggable Nashville civil rights map with ${visibleIndices.length} story ${visibleIndices.length===1?'location':'locations'}`}/>{tileError&&<div className="map-warning">Map background unavailable. Story stops still work; check your internet connection.</div>}</>;
+}

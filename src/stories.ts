@@ -10,8 +10,8 @@ const content: Stop[] = [
       36.164112,
       -86.785593
     ],
-    "text": "First Baptist Church, Capitol Hill, was a gathering place for Nashville’s sit-in movement. Students met at the former church site before walking together to downtown demonstrations. Organizing spaces like this helped turn shared convictions into disciplined collective action.",
-    "readerNote": "The modern church photograph shows the congregation’s later building, not the former organizing site marked on the map.",
+    "text": "First Baptist Church, Capitol Hill, was a gathering place for Nashville’s sit-in movement. Students met at the former church site at 319 Eighth Avenue North (formerly Spruce Street), west of Capitol Hill, before walking together to downtown demonstrations. Organizing spaces like this helped turn shared convictions into disciplined collective action.",
+    "readerNote": "The map marks the former church site at 319 Eighth Avenue North, now a parking area with a historical marker. The modern church photograph shows the congregation’s later building.",
     "photos": [
       {
         "id": "nash-smith",
@@ -172,7 +172,7 @@ const content: Stop[] = [
       36.16337,
       -86.781992
     ],
-    "text": "The struggle for equal treatment extended beyond lunch counters to restaurants and hotels. Cross Keys Restaurant and the nearby Hermitage Hotel were part of this downtown landscape of protest. Demonstrators challenged businesses that benefited from Black labor while denying Black customers equal access.",
+    "text": "The struggle for equal treatment extended beyond lunch counters to restaurants and hotels. Cross Keys Restaurant stood on Sixth Avenue near the Hermitage Hotel, part of this downtown landscape of protest. Demonstrators challenged businesses that benefited from Black labor while denying Black customers equal access.",
     "readerNote": "These photographs show the broader downtown setting, not Cross Keys Restaurant itself.",
     "photos": [
       {
@@ -360,7 +360,7 @@ const content: Stop[] = [
   {
     "id": "jail",
     "title": "Solidarity behind bars",
-    "location": "Courthouse and jail",
+    "location": "Historic jail · behind the courthouse",
     "date": "1960 · solidarity behind bars",
     "coordinates": [
       36.167381,

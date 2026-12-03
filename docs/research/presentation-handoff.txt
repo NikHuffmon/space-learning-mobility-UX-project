@@ -1,3 +1,15 @@
+FOLLOW-UP — December 3, 2026
+
+The professor confirmed the former church address (319 Eighth Avenue North), Cross Keys on Sixth Avenue near the Hermitage Hotel, and the existing jail placement behind the courthouse. Current copy reflects those confirmations. No new exact pin coordinates were invented. Conflicting dates in the legacy records still require editorial review.
+
+New local changes include the reconstruction note for Blues 2.0 (2014–2020), sub-story browsing of the current seven places, a fixed wider reading panel, an overview zoom-out limit, and Tiny History Desk. These sub-stories do not yet consolidate all 88 legacy records. See docs/EDITING.md and docs/research/professor-follow-up.txt.
+
+Tiny History Desk preserves eight interviewees, eight portraits, and 16 original Vimeo clip references. All 16 metadata requests reported domain_status_code 403; the first clip's player and direct Vimeo page were also checked in the browser and were restricted/unavailable. The public page states that access needs restoration. Request valid share URLs/privacy hashes, domain embedding permission, or approved replacement files from the owner. Do not describe playback as restored yet.
+
+Earlier notes below are retained as context; the location questions above have now been answered by the professor.
+
+---
+
 PRESENTATION CONTENT HANDOFF — December 2, 2026
 
 Seven visitor-facing stops now contain 13 unique sourced images, used in 16 carousel placements. Original research is preserved in docs/research/original-tour-records.json and photo-substitutions.json. The public interface no longer renders WordPress/map ids, migration language, missing-image notices, or internal review notes.

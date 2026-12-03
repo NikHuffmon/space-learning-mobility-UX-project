@@ -8,7 +8,7 @@ The current chapter explores Nashville’s civil rights movement through seven s
 
 ## Exploring the site
 
-The site includes Home, Explore, Stories, and About pages. In the explorer, visitors can drag and zoom the map, select numbered markers, or choose a location from the **All stops** menu. Each stop includes a photo carousel, a short narrative, and additional details and resources.
+The site includes Home, Explore, Stories, Tiny History Desk, and About pages. In the explorer, visitors can drag and zoom the map, select numbered markers, or choose a location from the **All stops** menu. Each stop includes a photo carousel, a short narrative, and additional details and resources. On desktop, the reading panel can expand to show larger photos and text. The map stops zooming out at a downtown overview and groups overlapping markers. Sub-story choices filter the map markers, connecting line, stop menu, and Previous/Next sequence together. The active theme is also available above the map and is preserved in shared URLs.
 
 Map markers are black, with gold highlighting the selected stop. SLaMLab branding uses Vanderbilt gold, and the interface uses black text on white backgrounds. Labels adapt to the map’s zoom level to keep nearby stops readable.
 
@@ -40,7 +40,11 @@ The build creates a `dist/` folder. Use the preview URL to view it rather than o
 
 ```text
 src/
-  main.tsx           Pages, navigation, map, and photo carousel
+  main.tsx           Pages, navigation, and photo carousel
+  MapView.tsx        Map, marker grouping, and zoom limits
+  subStories.ts      Groups of related places
+  interviews.ts      Tiny History Desk names and video references
+  TinyHistoryDesk.tsx Interview collection page
   About.tsx          Lab introduction and project background
   stories.ts         Stop locations, narratives, photos, and sources
   style.css          Site styling and responsive layouts
@@ -69,6 +73,12 @@ Research materials live in `docs/research/`:
 - `presentation-handoff.txt` lists outstanding questions and material to request from the project team.
 
 The local `filesFromProfessor/` folder is excluded from Git. Copy only the assets intended for the website into `public/`.
+
+## Tiny History Desk
+
+The oral-history page preserves eight interviewees, portraits, and 16 original Vimeo clip references from the Jefferson Street Sound Museum collection. The original videos currently report access restrictions; the page explains this while public playback is being restored. Interview data lives in `src/interviews.ts`.
+
+See [the editing guide](docs/EDITING.md) for changing stories, sub-stories, images, video references, and project credits.
 
 ## Content review
 
