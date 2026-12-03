@@ -1,0 +1,838 @@
+{
+  "original_stops": [
+    {
+      "id": "church",
+      "title": "A place to organize",
+      "location": "First Baptist Church · historic site",
+      "date": "1960 movement · historic site to confirm",
+      "coordinates": [
+        36.164112,
+        -86.785593
+      ],
+      "text": "The recovered tour begins at the former First Baptist Church site, described as a headquarters for the sit-in movement. Students gathered here before walking together to downtown demonstrations. The tour pairs the church with a historical marker and the first rules of nonviolent conduct.",
+      "photos": [
+        {
+          "alt": "Archival image referenced by the original tour: 1-MLK-300x192.jpg",
+          "caption": "Original tour step 1 · image file requested",
+          "filename": "1-MLK-300x192.jpg",
+          "originalUrl": "https://slam.app.vanderbilt.edu/wp-content/uploads/2019/07/1-MLK-300x192.jpg",
+          "missing": true,
+          "sourceMarkerId": "298"
+        },
+        {
+          "alt": "Archival image referenced by the original tour: 2-sit-in-marker-225x300.jpg",
+          "caption": "Original tour step 2 · image file requested",
+          "filename": "2-sit-in-marker-225x300.jpg",
+          "originalUrl": "https://slam.app.vanderbilt.edu/wp-content/uploads/2019/07/2-sit-in-marker-225x300.jpg",
+          "missing": true,
+          "sourceMarkerId": "299"
+        },
+        {
+          "alt": "Archival image referenced by the original tour: 3-First-Baptist-Church-300x195.png",
+          "caption": "Original tour step 3 · image file requested",
+          "filename": "3-First-Baptist-Church-300x195.png",
+          "originalUrl": "https://slam.app.vanderbilt.edu/wp-content/uploads/2019/07/3-First-Baptist-Church-300x195.png",
+          "missing": true,
+          "sourceMarkerId": "300"
+        }
+      ],
+      "reviewNote": "The archive’s church coordinates differ between collections. This pin follows the downtown tour; confirm the historic site before presenting a walking route.",
+      "sourceIds": [
+        "298",
+        "299",
+        "300",
+        "301"
+      ],
+      "sources": [
+        {
+          "markerId": "298",
+          "tourStep": 1,
+          "title": "Downtown Civil Rights Tour 1",
+          "text": "“I came to Nashville not to bring inspiration, but to gain inspiration from The Great Movement that has taken place in this community” – Martin Luther King Jr speaking at Fisk University, April 20th 1960. Image courtesy of the Nashville Banner Archives, Special Collections Division of Nashville Public Library.",
+          "icon": "protest_fist.png",
+          "mediaFiles": [
+            "1-MLK-300x192.jpg"
+          ]
+        },
+        {
+          "markerId": "299",
+          "tourStep": 2,
+          "title": "Downtown Civil Rights Tour 2",
+          "text": "This walking tour will focus on the sit-ins that took. Place in Nashville during the civil-rights movement. These non-violent sit-in demonstrations were integral in the fight for racial equality and desegregation. Each point on the tour holds significance to the movement. At each stop we will share with you one of the Rules of Conduct carried by protestors during the sit-in demonstrations. We will begin the tour at the former site of the First Baptist Church – the headquarters of the sit-in movement. It was on this site that the demonstrators for the first sit-in movement met to walk together to the demonstrations, a testament to the significance of the church in the civil rights movement. Here you will find a placard commemorating the movement. Code of Conduct #1: Do not block entrances to stores outside nor the aisles inside. Photo of historical marker taken by authors, 10/21/2015.",
+          "icon": "information-1.png",
+          "mediaFiles": [
+            "2-sit-in-marker-225x300.jpg"
+          ]
+        },
+        {
+          "markerId": "300",
+          "tourStep": 3,
+          "title": "Downtown Civil Rights Tour 3",
+          "text": "First Baptist Church as it once stood. Image courtesy of the Nashville Banner Archives, Special Collections Division of Nashville Public Library.",
+          "icon": "church-1.png",
+          "mediaFiles": [
+            "3-First-Baptist-Church-300x195.png"
+          ]
+        },
+        {
+          "markerId": "301",
+          "tourStep": 4,
+          "title": "Downtown Civil Rights Tour 4",
+          "text": "Code of Conduct Rule#2: Do refer information seekers to your leader in a polite manner.",
+          "icon": "text-1.png",
+          "mediaFiles": []
+        }
+      ]
+    },
+    {
+      "id": "rosa-parks",
+      "title": "Memory in the street",
+      "location": "Rosa L. Parks Avenue",
+      "date": "Later commemoration · photo documented in 2015",
+      "coordinates": [
+        36.162969,
+        -86.784839
+      ],
+      "text": "The original tour pauses at the street renamed Rosa L. Parks Avenue to consider how the civil rights movement is remembered in Nashville’s landscape. Its accompanying street photograph was recorded by the tour authors on October 21, 2015.",
+      "photos": [
+        {
+          "alt": "Archival image referenced by the original tour: 5-Rosa-Parks-Blvd-300x225.jpg",
+          "caption": "Original tour step 5 · image file requested",
+          "filename": "5-Rosa-Parks-Blvd-300x225.jpg",
+          "originalUrl": "https://slam.app.vanderbilt.edu/wp-content/uploads/2019/07/5-Rosa-Parks-Blvd-300x225.jpg",
+          "missing": true,
+          "sourceMarkerId": "302"
+        }
+      ],
+      "reviewNote": "The modern photograph date is not the date of the street renaming.",
+      "sourceIds": [
+        "302"
+      ],
+      "sources": [
+        {
+          "markerId": "302",
+          "tourStep": 5,
+          "title": "Downtown Civil Rights Tour 5",
+          "text": "8th Ave has been re-named to Rosa L Parks Avenue… a nod to civil-rights movement’s impact on Nashville’s landscape. Photo taken by authors, 10/21/2015.",
+          "icon": "protest_fist.png",
+          "mediaFiles": [
+            "5-Rosa-Parks-Blvd-300x225.jpg"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "library",
+      "title": "Reading the city’s history",
+      "location": "Church Street · Nashville Public Library",
+      "date": "Civil rights era · comparison photo from 2015",
+      "coordinates": [
+        36.162357,
+        -86.782202
+      ],
+      "text": "The archived tour connects a civil rights demonstration on Church Street with the site of the Nashville Public Library. A second image shows the location decades later. Together they invite visitors to compare the historical street scene with the city they see today.",
+      "photos": [
+        {
+          "alt": "Archival image referenced by the original tour: 6-Nashville-Public-Library-300x192.jpg",
+          "caption": "Original tour step 6 · image file requested",
+          "filename": "6-Nashville-Public-Library-300x192.jpg",
+          "originalUrl": "https://slam.app.vanderbilt.edu/wp-content/uploads/2019/07/6-Nashville-Public-Library-300x192.jpg",
+          "missing": true,
+          "sourceMarkerId": "303"
+        },
+        {
+          "alt": "Archival image referenced by the original tour: 7-NPL-now-300x225.jpg",
+          "caption": "Original tour step 7 · image file requested",
+          "filename": "7-NPL-now-300x225.jpg",
+          "originalUrl": "https://slam.app.vanderbilt.edu/wp-content/uploads/2019/07/7-NPL-now-300x225.jpg",
+          "missing": true,
+          "sourceMarkerId": "304"
+        }
+      ],
+      "reviewNote": "The original caption does not give a precise date for the demonstration. The exact historic building/site identification remains for review.",
+      "sourceIds": [
+        "303",
+        "304"
+      ],
+      "sources": [
+        {
+          "markerId": "303",
+          "tourStep": 6,
+          "title": "Downtown Civil Rights Tour 6",
+          "text": "This building on Church Street was once the site of a civil-rights demonstration (pictured here) before it was the Nashville Public Library. Image courtesy of the Nashville Banner Archives, Special Collections Division of Nashville Public Library.",
+          "icon": "protest_crowd.png",
+          "mediaFiles": [
+            "6-Nashville-Public-Library-300x192.jpg"
+          ]
+        },
+        {
+          "markerId": "304",
+          "tourStep": 7,
+          "title": "Downtown Civil Rights Tour 7",
+          "text": "Code of Conduct Rule #3: Do not hold conversations with the floor walker. This image is at the same site of the previous photograph about 60 years later. Image taken by authors, 10/21/2015.",
+          "icon": "book.png",
+          "mediaFiles": [
+            "7-NPL-now-300x225.jpg"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cross-keys",
+      "title": "Stories at the lunch counter",
+      "location": "Cross Keys Restaurant · former site",
+      "date": "Civil rights era · tour documented in 2015",
+      "coordinates": [
+        36.16337,
+        -86.781992
+      ],
+      "text": "The tour identifies this location with Cross Keys Restaurant and an oral-history account from Betty Nixon. It pairs the historical image with a modern street photograph and asks visitors to consider the discipline of nonviolent protest: remain friendly and courteous.",
+      "photos": [
+        {
+          "alt": "Archival image referenced by the original tour: 8-Cross-Keys-300x172.png",
+          "caption": "Original tour step 8 · image file requested",
+          "filename": "8-Cross-Keys-300x172.png",
+          "originalUrl": "https://slam.app.vanderbilt.edu/wp-content/uploads/2019/07/8-Cross-Keys-300x172.png",
+          "missing": true,
+          "sourceMarkerId": "305"
+        },
+        {
+          "alt": "Archival image referenced by the original tour: 10-Cross-keys-now-225x300.jpg",
+          "caption": "Original tour step 10 · image file requested",
+          "filename": "10-Cross-keys-now-225x300.jpg",
+          "originalUrl": "https://slam.app.vanderbilt.edu/wp-content/uploads/2019/07/10-Cross-keys-now-225x300.jpg",
+          "missing": true,
+          "sourceMarkerId": "307"
+        }
+      ],
+      "reviewNote": "The 2015 caption names the business then occupying the site. It should not be presented as the current tenant. Betty Nixon’s audio is referenced in the narrative but no playable audio source was recovered from these three popup records.",
+      "sourceIds": [
+        "305",
+        "306",
+        "307"
+      ],
+      "sources": [
+        {
+          "markerId": "305",
+          "tourStep": 8,
+          "title": "Downtown Civil Rights Tour 8",
+          "text": "This site used to be a restaurant called Cross Keys Restaurant. The following audio clip reflects Betty Nixon’s personal experience at the restaurant. Image taken by authors in the Civil Rights Reading Room, Special Collections Division of the Nashville Pubic Library. Audio courtesy of the Special Collections Division of Nashville Public Library.",
+          "icon": "strike-1.png",
+          "mediaFiles": [
+            "8-Cross-Keys-300x172.png"
+          ]
+        },
+        {
+          "markerId": "306",
+          "tourStep": 9,
+          "title": "Downtown Civil Rights Tour 9",
+          "text": "Code of Conduct Rule #4: Do show yourself friendly and courteous at all times.",
+          "icon": "text-1.png",
+          "mediaFiles": []
+        },
+        {
+          "markerId": "307",
+          "tourStep": 10,
+          "title": "Downtown Civil Rights Tour 10",
+          "text": "Cross Keys Restaurant today at 221 Church Street. Currently known as Caesar’s Italian Restaurant. Image taken by authors, 10/21/2015.",
+          "icon": "strike-1.png",
+          "mediaFiles": [
+            "10-Cross-keys-now-225x300.jpg"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fifth-avenue",
+      "title": "Taking a seat for equality",
+      "location": "Fifth Avenue · downtown lunch counters",
+      "date": "February 13, 1960 · sit-ins in the archive",
+      "coordinates": [
+        36.163812,
+        -86.780665
+      ],
+      "text": "The downtown tour brings together Harvey’s, Cain-Sloan, Woolworth, McClellan’s, Kress, and Walgreens. Its captions describe how Black customers could buy goods in segregated stores but were denied service at lunch counters. The Woolworth image is dated February 13, 1960 in the tour. Other photographs show the department stores and lunch counters in this area. Conduct rules accompany the images, emphasizing restraint and reporting serious incidents.",
+      "photos": [
+        {
+          "alt": "Archival image referenced by the original tour: 11-sit-in-protest-284x300.jpg",
+          "caption": "Original tour step 11 · image file requested",
+          "filename": "11-sit-in-protest-284x300.jpg",
+          "originalUrl": "https://slam.app.vanderbilt.edu/wp-content/uploads/2019/07/11-sit-in-protest-284x300.jpg",
+          "missing": true,
+          "sourceMarkerId": "308"
+        },
+        {
+          "alt": "Archival image referenced by the original tour: 12-Harveys-225x300.jpg",
+          "caption": "Original tour step 12 · image file requested",
+          "filename": "12-Harveys-225x300.jpg",
+          "originalUrl": "https://slam.app.vanderbilt.edu/wp-content/uploads/2019/07/12-Harveys-225x300.jpg",
+          "missing": true,
+          "sourceMarkerId": "309"
+        },
+        {
+          "alt": "Archival image referenced by the original tour: 13-Cain-Sloan-300x223.jpg",
+          "caption": "Original tour step 13 · image file requested",
+          "filename": "13-Cain-Sloan-300x223.jpg",
+          "originalUrl": "https://slam.app.vanderbilt.edu/wp-content/uploads/2019/07/13-Cain-Sloan-300x223.jpg",
+          "missing": true,
+          "sourceMarkerId": "310"
+        },
+        {
+          "alt": "Archival image referenced by the original tour: 14-Cain-Sloan-now-225x300.jpg",
+          "caption": "Original tour step 14 · image file requested",
+          "filename": "14-Cain-Sloan-now-225x300.jpg",
+          "originalUrl": "https://slam.app.vanderbilt.edu/wp-content/uploads/2019/07/14-Cain-Sloan-now-225x300.jpg",
+          "missing": true,
+          "sourceMarkerId": "311"
+        },
+        {
+          "alt": "Archival image referenced by the original tour: 15-5th-Ave-marker-225x300.jpg",
+          "caption": "Original tour step 15 · image file requested",
+          "filename": "15-5th-Ave-marker-225x300.jpg",
+          "originalUrl": "https://slam.app.vanderbilt.edu/wp-content/uploads/2019/07/15-5th-Ave-marker-225x300.jpg",
+          "missing": true,
+          "sourceMarkerId": "312"
+        },
+        {
+          "alt": "Archival image referenced by the original tour: 16-Woolworth-sit-in-300x168.jpg",
+          "caption": "Original tour step 16 · image file requested",
+          "filename": "16-Woolworth-sit-in-300x168.jpg",
+          "originalUrl": "https://slam.app.vanderbilt.edu/wp-content/uploads/2019/07/16-Woolworth-sit-in-300x168.jpg",
+          "missing": true,
+          "sourceMarkerId": "313"
+        },
+        {
+          "alt": "Archival image referenced by the original tour: 17-5th-Ave-sit-ins-marker-300x225.jpg",
+          "caption": "Original tour step 17 · image file requested",
+          "filename": "17-5th-Ave-sit-ins-marker-300x225.jpg",
+          "originalUrl": "https://slam.app.vanderbilt.edu/wp-content/uploads/2019/07/17-5th-Ave-sit-ins-marker-300x225.jpg",
+          "missing": true,
+          "sourceMarkerId": "314"
+        },
+        {
+          "alt": "Archival image referenced by the original tour: 18-McClellans-217x300.png",
+          "caption": "Original tour step 18 · image file requested",
+          "filename": "18-McClellans-217x300.png",
+          "originalUrl": "https://slam.app.vanderbilt.edu/wp-content/uploads/2019/07/18-McClellans-217x300.png",
+          "missing": true,
+          "sourceMarkerId": "315"
+        },
+        {
+          "alt": "Archival image referenced by the original tour: 19-Kress-300x225.jpg",
+          "caption": "Original tour step 19 · image file requested",
+          "filename": "19-Kress-300x225.jpg",
+          "originalUrl": "https://slam.app.vanderbilt.edu/wp-content/uploads/2019/07/19-Kress-300x225.jpg",
+          "missing": true,
+          "sourceMarkerId": "316"
+        },
+        {
+          "alt": "Archival image referenced by the original tour: 20-Walgreens-225x300.jpg",
+          "caption": "Original tour step 20 · image file requested",
+          "filename": "20-Walgreens-225x300.jpg",
+          "originalUrl": "https://slam.app.vanderbilt.edu/wp-content/uploads/2019/07/20-Walgreens-225x300.jpg",
+          "missing": true,
+          "sourceMarkerId": "317"
+        },
+        {
+          "alt": "Archival image referenced by the original tour: 21-Walgreens-sit-in-300x212.png",
+          "caption": "Original tour step 21 · image file requested",
+          "filename": "21-Walgreens-sit-in-300x212.png",
+          "originalUrl": "https://slam.app.vanderbilt.edu/wp-content/uploads/2019/07/21-Walgreens-sit-in-300x212.png",
+          "missing": true,
+          "sourceMarkerId": "318"
+        }
+      ],
+      "reviewNote": "This is a grouped Fifth Avenue-area storytelling pin, not the exact location of every business. The original tour repeats “Rule #6” for two different rules. Dates refer to specific source photographs/events, not every image in this card.",
+      "sourceIds": [
+        "308",
+        "309",
+        "310",
+        "311",
+        "312",
+        "313",
+        "314",
+        "315",
+        "316",
+        "317",
+        "318"
+      ],
+      "sources": [
+        {
+          "markerId": "308",
+          "tourStep": 11,
+          "title": "Downtown Civil Rights Tour 11",
+          "text": "Code of Conduct Rule #6: Do not strike back nor curse if abused. Image courtesy of the Nashville Banner Archives, Special Collections Division of the Nashville Public Library.",
+          "icon": "police_brutality.png",
+          "mediaFiles": [
+            "11-sit-in-protest-284x300.jpg"
+          ]
+        },
+        {
+          "markerId": "309",
+          "tourStep": 12,
+          "title": "Downtown Civil Rights Tour 12",
+          "text": "This site used to be a large department store known as Harvey’s. In the segregated South, black patrons could purchase goods from department stores, but they were not permitted to sit at the lunch counters or use the bathrooms in white-owned department stores. Harvey’s was a site for sit-in demonstrations. Within a few days a plan was worked out and integration of the counters quietly began. It was, Greenfield Pitts of Harvey’s added, not just the right thing to do commercially, but the right thing to do morally. As for himself, he added, he was tired of all those important and influential white people who went around saying that they knew what black people wanted but who did not deign to talk to black people. Code of Conduct Rule #6: Do sit straight; always face the counter. Image taken by authors, 10/21/2015.",
+          "icon": "strike-1.png",
+          "mediaFiles": [
+            "12-Harveys-225x300.jpg"
+          ]
+        },
+        {
+          "markerId": "310",
+          "tourStep": 13,
+          "title": "Downtown Civil Rights Tour 13",
+          "text": "Code of Conduct Rule #7: Do not laugh out loud.",
+          "icon": "text-1.png",
+          "mediaFiles": [
+            "13-Cain-Sloan-300x223.jpg"
+          ]
+        },
+        {
+          "markerId": "311",
+          "tourStep": 14,
+          "title": "Downtown Civil Rights Tour 14",
+          "text": "This building once housed Cain-Sloan’s Department store, which was the site of some of Nashville’s first sit-in demonstrations. Image taken by authors, 10/21/2015.",
+          "icon": "strike-1.png",
+          "mediaFiles": [
+            "14-Cain-Sloan-now-225x300.jpg"
+          ]
+        },
+        {
+          "markerId": "312",
+          "tourStep": 15,
+          "title": "Downtown Civil Rights Tour 15",
+          "text": "Fifth Avenue was a site for sit-ins and has become a culturally significant area to Nashville for a variety of reasons. Note the number of memorial placards on this street. Image taken by authors, 10/21/2015.",
+          "icon": "information-1.png",
+          "mediaFiles": [
+            "15-5th-Ave-marker-225x300.jpg"
+          ]
+        },
+        {
+          "markerId": "313",
+          "tourStep": 16,
+          "title": "Downtown Civil Rights Tour 16",
+          "text": "This image shows the first organized sit-in demonstration at Woolworths on Fifth Ave: February 13th, 1960. Image courtesy of the Nashville Banner Archives, Special Collections Division of the Nashville Public Library.",
+          "icon": "strike-1.png",
+          "mediaFiles": [
+            "16-Woolworth-sit-in-300x168.jpg"
+          ]
+        },
+        {
+          "markerId": "314",
+          "tourStep": 17,
+          "title": "Downtown Civil Rights Tour 17",
+          "text": "Code of Conduct Rule #8: Do report serious incidents to your leader.",
+          "icon": "text-1.png",
+          "mediaFiles": [
+            "17-5th-Ave-sit-ins-marker-300x225.jpg"
+          ]
+        },
+        {
+          "markerId": "315",
+          "tourStep": 18,
+          "title": "Downtown Civil Rights Tour 18",
+          "text": "This image shows both McClellan's and Woolworth department stores - both were sites of numerous sit-in demonstrations. Image courtesy of the Nashville Banner Archives, Special Collections Division of the Nashville Public Library.",
+          "icon": "strike-1.png",
+          "mediaFiles": [
+            "18-McClellans-217x300.png"
+          ]
+        },
+        {
+          "markerId": "316",
+          "tourStep": 19,
+          "title": "Downtown Civil Rights Tour 19",
+          "text": "Image taken by authors, 10/21/2015.",
+          "icon": "photo_landscape.png",
+          "mediaFiles": [
+            "19-Kress-300x225.jpg"
+          ]
+        },
+        {
+          "markerId": "317",
+          "tourStep": 20,
+          "title": "Downtown Civil Rights Tour 20",
+          "text": "Image taken by authors, 10/21/2015.",
+          "icon": "photo_landscape.png",
+          "mediaFiles": [
+            "20-Walgreens-225x300.jpg"
+          ]
+        },
+        {
+          "markerId": "318",
+          "tourStep": 21,
+          "title": "Downtown Civil Rights Tour 21",
+          "text": "This image is of a sit-in at Walgreen’s. **Discussion Question: What do you notice in this image in light of the sit-in Codes of Conduct you have learned so far? Image courtesy of the Nashville Banner Archives, Special Collections Division of the Nashville Public Library.",
+          "icon": "strike-1.png",
+          "mediaFiles": [
+            "21-Walgreens-sit-in-300x212.png"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "courthouse",
+      "title": "A march meets the mayor",
+      "location": "Davidson County Courthouse",
+      "date": "April 19, 1960 · Silent March",
+      "coordinates": [
+        36.167073,
+        -86.778469
+      ],
+      "text": "The archived tour follows the Silent March to the courthouse after the bombing of attorney Z. Alexander Looby’s home. An image caption identifies Diane Nash leading the march on April 19, 1960. At the courthouse, demonstrators confronted Mayor Ben West over segregation. The source account records his agreement that lunch counters should be desegregated.",
+      "photos": [
+        {
+          "alt": "Archival image referenced by the original tour: 22-silent-march-300x195.png",
+          "caption": "Original tour step 22 · image file requested",
+          "filename": "22-silent-march-300x195.png",
+          "originalUrl": "https://slam.app.vanderbilt.edu/wp-content/uploads/2019/07/22-silent-march-300x195.png",
+          "missing": true,
+          "sourceMarkerId": "319"
+        },
+        {
+          "alt": "Archival image referenced by the original tour: 23-Looby-bombing-231x300.png",
+          "caption": "Original tour step 23 · image file requested",
+          "filename": "23-Looby-bombing-231x300.png",
+          "originalUrl": "https://slam.app.vanderbilt.edu/wp-content/uploads/2019/07/23-Looby-bombing-231x300.png",
+          "missing": true,
+          "sourceMarkerId": "320"
+        },
+        {
+          "alt": "Archival image referenced by the original tour: 25-Diane-Nash-courthouse-300x203.jpg",
+          "caption": "Original tour step 25 · image file requested",
+          "filename": "25-Diane-Nash-courthouse-300x203.jpg",
+          "originalUrl": "https://slam.app.vanderbilt.edu/wp-content/uploads/2019/07/25-Diane-Nash-courthouse-300x203.jpg",
+          "missing": true,
+          "sourceMarkerId": "322"
+        },
+        {
+          "alt": "Archival image referenced by the original tour: 26-courthouse-plaque-225x300.jpg",
+          "caption": "Original tour step 26 · image file requested",
+          "filename": "26-courthouse-plaque-225x300.jpg",
+          "originalUrl": "https://slam.app.vanderbilt.edu/wp-content/uploads/2019/07/26-courthouse-plaque-225x300.jpg",
+          "missing": true,
+          "sourceMarkerId": "323"
+        }
+      ],
+      "reviewNote": "The bombing photograph is part of the story told here; this pin does not mark Looby’s home. A separate courthouse record has conflicting April 19/21 metadata. The suspect quotation in marker 128 is excluded from this narrative pending verification.",
+      "sourceIds": [
+        "319",
+        "320",
+        "321",
+        "322",
+        "323",
+        "324"
+      ],
+      "sources": [
+        {
+          "markerId": "319",
+          "tourStep": 22,
+          "title": "Downtown Civil Rights Tour 22",
+          "text": "This image shows Diane Nash leading a silent march to the Nashville courthouse in response to the bombing of a prominent black lawyer involved in the civil rights movement, Z. Alexander Looby. April 19, 1960. Image courtesy of the Nashville Banner Archives, Special Collections Division of the Nashville Public Library. Audio courtesy of the Special Collections Division of the Nashville Public Library.",
+          "icon": "crowd.png",
+          "mediaFiles": [
+            "22-silent-march-300x195.png",
+            "DCRT-22-silent-march.m4a"
+          ]
+        },
+        {
+          "markerId": "320",
+          "tourStep": 23,
+          "title": "Downtown Civil Rights Tour 23",
+          "text": "This is an image of the damage caused by the bomb to Z. Alexander Looby’s home. Image courtesy of the Nashville Banner Archives, Special Collections Division of the Nashville Public Library. Audio courtesy of the Special Collections Division of the Nashville Public Library.",
+          "icon": "police_arrest.png",
+          "mediaFiles": [
+            "23-Looby-bombing-231x300.png",
+            "DCRT-23-non-violent-response.m4a"
+          ]
+        },
+        {
+          "markerId": "321",
+          "tourStep": 24,
+          "title": "Downtown Civil Rights Tour 24",
+          "text": "Video taken by authors, 10/21/2015.",
+          "icon": "film_play-3.png",
+          "mediaFiles": [
+            "24-courthouse-video.mp4"
+          ]
+        },
+        {
+          "markerId": "322",
+          "tourStep": 25,
+          "title": "Downtown Civil Rights Tour 25",
+          "text": "This is a photo taken on the day that Mayor Ben West agreed that lunch counters should be desegregated, but that desegregation should be the business owner’s decision, not the government’s (April 19th, 1960). Code of Conduct Rule #9: Do not leave your seat until your leader has given you permission. Image courtesy of the Nashville Banner Archives, Special Collections Division of the Nashville Public Library.",
+          "icon": "crowd_rally.png",
+          "mediaFiles": [
+            "25-Diane-Nash-courthouse-300x203.jpg"
+          ]
+        },
+        {
+          "markerId": "323",
+          "tourStep": 26,
+          "title": "Downtown Civil Rights Tour 26",
+          "text": "Photo taken by authors, 10/21/2015.",
+          "icon": "courthouse.png",
+          "mediaFiles": [
+            "26-courthouse-plaque-225x300.jpg"
+          ]
+        },
+        {
+          "markerId": "324",
+          "tourStep": 27,
+          "title": "Downtown Civil Rights Tour 27",
+          "text": "Code of Conduct Rule #10: Do remember the teachings of Jesus Christ, Mahatma Gandhi and Martin Luther King.",
+          "icon": "text-1.png",
+          "mediaFiles": []
+        }
+      ]
+    },
+    {
+      "id": "jail",
+      "title": "Solidarity behind bars",
+      "location": "Courthouse jail · archive tour location",
+      "date": "1960 sit-in movement · recollection date unconfirmed",
+      "coordinates": [
+        36.167381,
+        -86.778676
+      ],
+      "text": "The final historical stop concerns the jail where sit-in demonstrators were taken after arrest. In an oral-history excerpt, Candie Carawan recalls the segregation of prisoners into different cells and the singing that connected them. The original tour closes by inviting visitors back to the library’s Civil Rights Room to reflect on what they have encountered.",
+      "photos": [
+        {
+          "alt": "Archival image referenced by the original tour: 28-jail-225x300.jpg",
+          "caption": "Original tour step 28 · image file requested",
+          "filename": "28-jail-225x300.jpg",
+          "originalUrl": "https://slam.app.vanderbilt.edu/wp-content/uploads/2019/07/28-jail-225x300.jpg",
+          "missing": true,
+          "sourceMarkerId": "325"
+        }
+      ],
+      "reviewNote": "The exported pin is the old tour’s jail storytelling location. Confirm the historic jail site and the date of the recalled arrests. The oral-history text is available, but a playable recording was not recovered for this marker.",
+      "sourceIds": [
+        "325",
+        "326"
+      ],
+      "sources": [
+        {
+          "markerId": "325",
+          "tourStep": 28,
+          "title": "Downtown Civil Rights Tour 28",
+          "text": "Here is the jail where sit-in demonstrators were brought after their arrest. The following is a testimony from Candie Carawan: “there was a great feeling of solidarity and righteousness, you know, when like eighty of us were arrested, we were all taken out in the paddy wagons. We were all kind of booked together in the jail. But then once we were booked, there was one other white woman and myself. We were peeled off into one cell by ourselves, and the African-American women were in one cell, and the African-American men, which was the largest group, was in one cell. And then there were maybe two or three white guys in their cell. So there were like four cells, you know, one very, very crowded with black guys, one pretty crowded with the women, and these two cells for the white people… If the singing hadn’t been so strong, I think it would have been really hard, but we could hear the singing from the other cells. And then they would call down, they’d say, ‘Now Barbara and Candie, are you all singing?’ You know, what would you like to contribute. ‘Are you dancing over there?’ You know, it was a connection. The music made a connection which was very important.\" Oral history courtesy of Special Collections Division at the Nashville Public Library. Photo taken by authors, 10/21/2015.",
+          "icon": "police_arrest.png",
+          "mediaFiles": [
+            "28-jail-225x300.jpg"
+          ]
+        },
+        {
+          "markerId": "326",
+          "tourStep": 29,
+          "title": "Downtown Civil Rights Tour 29",
+          "text": "You have now finished the walking tour! Please head back to the Nashville Public Library and make a stop at the Civil Rights room to reflect on the tour.",
+          "icon": "information-1.png",
+          "mediaFiles": []
+        }
+      ]
+    }
+  ],
+  "presentation_photos": {
+    "nash-smith": {
+      "id": "nash-smith",
+      "filename": "nash-smith.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nash_and_Smith_Nashville_sit-ins_1960.jpg",
+      "downloadUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Nash_and_Smith_Nashville_sit-ins_1960.jpg/1280px-Nash_and_Smith_Nashville_sit-ins_1960.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Gerald Holly, staff photographer for The Tennessean .",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "date": "Photographed April 9, 1960; published April 10, 1960.",
+      "description": "Diane Nash and Kelly Miller Smith review a prepared statement in response to the Biracial Committee's recommendations concerning lunch counter desegregation in Nashville, Tennessee.",
+      "credit": "Originally published with the article \"Negros Reject Biracial Group's Suggestions\" in The Tennessean on April 10, 1960.",
+      "changes": "Display resized to fit; no content changes."
+    },
+    "rodney-powell": {
+      "id": "rodney-powell",
+      "filename": "rodney-powell.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rodney_Powell_Nashville_sit-ins_1960.jpg",
+      "downloadUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Rodney_Powell_Nashville_sit-ins_1960.jpg/1280px-Rodney_Powell_Nashville_sit-ins_1960.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "James Garvin \"Jimmy\" Ellis (1921–1982), staff photographer for The Tennessean",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "date": "Photographed March 25, 1960; published March 26, 1960.",
+      "description": "Rodney Powell (standing) talks with other sit-in participants at Walgreens drugstore in Nashville, Tennessee.",
+      "credit": "Originally published with the article \"Negro Sit-Ins Resumed Here\" in The Tennessean on March 26, 1960.",
+      "changes": "Display resized to fit; no content changes."
+    },
+    "church-present": {
+      "id": "church-present",
+      "filename": "church-present.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:First_Baptist_Church,_Capitol_Hill,_Nashville.jpg",
+      "downloadUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/First_Baptist_Church%2C_Capitol_Hill%2C_Nashville.jpg/1280px-First_Baptist_Church%2C_Capitol_Hill%2C_Nashville.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Mx. Granger",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "date": "12 March 2017 (according to Exif data)",
+      "description": "First Baptist Church, Capitol Hill, Nashville",
+      "credit": "Own work",
+      "changes": "Display resized to fit; no content changes."
+    },
+    "library-front": {
+      "id": "library-front",
+      "filename": "library-front.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nashville_Public_Library_main_branch.jpg",
+      "downloadUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Nashville_Public_Library_main_branch.jpg/1280px-Nashville_Public_Library_main_branch.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Mx. Granger",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "date": "12 March 2017 (according to Exif data)",
+      "description": "Main branch of the Nashville Public Library , at 615 Church St, Nashville, Tennessee.",
+      "credit": "Own work",
+      "changes": "Display resized to fit; no content changes."
+    },
+    "library-2023": {
+      "id": "library-2023",
+      "filename": "library-2023.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nashville_Public_Library_2023a.jpg",
+      "downloadUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Nashville_Public_Library_2023a.jpg/1280px-Nashville_Public_Library_2023a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Antony-22",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2023-10-28 16:24:11",
+      "description": "Nashville Public Library in Nashville, Tennessee in 2023",
+      "credit": "Own work",
+      "changes": "Display resized to fit; no content changes."
+    },
+    "rosa-parks-one": {
+      "id": "rosa-parks-one",
+      "filename": "rosa-parks-one.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rosa_L._Parks_Boulevard,_Nashville,_TN_(54384289216).jpg",
+      "downloadUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Rosa_L._Parks_Boulevard%2C_Nashville%2C_TN_%2854384289216%29.jpg/1280px-Rosa_L._Parks_Boulevard%2C_Nashville%2C_TN_%2854384289216%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Warren LeMay from Chicago, IL, United States",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "date": "2024-05-28 17:37",
+      "description": "William R. Snodgrass Tennessee Tower (Skidmore, Owings and Merrill, 1970) visible in the background.",
+      "credit": "Rosa L. Parks Boulevard, Nashville, TN",
+      "changes": "Display resized to fit; no content changes."
+    },
+    "rosa-parks-two": {
+      "id": "rosa-parks-two",
+      "filename": "rosa-parks-two.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rosa_L._Parks_Boulevard,_Nashville,_TN_(54384668180).jpg",
+      "downloadUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Rosa_L._Parks_Boulevard%2C_Nashville%2C_TN_%2854384668180%29.jpg/1280px-Rosa_L._Parks_Boulevard%2C_Nashville%2C_TN_%2854384668180%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Warren LeMay from Chicago, IL, United States",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "date": "2024-05-28 17:37",
+      "description": "William R. Snodgrass Tennessee Tower (Skidmore, Owings and Merrill, 1970) visible in the background.",
+      "credit": "Rosa L. Parks Boulevard, Nashville, TN",
+      "changes": "Display resized to fit; no content changes."
+    },
+    "woolworth": {
+      "id": "woolworth",
+      "filename": "woolworth.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Woolworth_Building,_5th_Avenue,_Nashville,_TN_(54385243119).jpg",
+      "downloadUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Woolworth_Building%2C_5th_Avenue%2C_Nashville%2C_TN_%2854385243119%29.jpg/1280px-Woolworth_Building%2C_5th_Avenue%2C_Nashville%2C_TN_%2854385243119%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Warren LeMay from Chicago, IL, United States",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "date": "2024-05-28 18:31",
+      "description": "Built in the 1890s and renovated to its present appearance in the 1930s or 1940s, this Art Moderne-style building was once the home of the Downtown Nashville location of the F. W. Woolworth Company, a discount variety store, and was the site of Civil Rights sit-ins during the 1960s, which protested racial segregation within the store. The building is clad in terra cotta with decorative reliefs, polychromatic trim and spandrels, metal-frame windows, and a large storefront beneath a suspended canopy on the ground floor. The building is a contributing structure in the Fifth Avenue Historic District, listed on the National Register of Historic Places in 1983. Today, the building houses the Woolworth Theatre.",
+      "credit": "Woolworth Building, 5th Avenue, Nashville, TN",
+      "changes": "Display resized to fit; no content changes."
+    },
+    "woolworth-2021": {
+      "id": "woolworth-2021",
+      "filename": "woolworth-2021.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Woolworth_on_5th_Nashville.jpg",
+      "downloadUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Woolworth_on_5th_Nashville.jpg/1280px-Woolworth_on_5th_Nashville.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Wikilibrarian10",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2021-01-18 10:53:47",
+      "description": "Woolworth Building, 221 5th Ave. N., Nashville, TN",
+      "credit": "Own work",
+      "changes": "Display resized to fit; no content changes."
+    },
+    "hermitage": {
+      "id": "hermitage",
+      "filename": "hermitage.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Facade_of_Hermitage_Hotel_-_Nashville_-_Tennessee_-_USA_(10234071866).jpg",
+      "downloadUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Facade_of_Hermitage_Hotel_-_Nashville_-_Tennessee_-_USA_%2810234071866%29.jpg/1280px-Facade_of_Hermitage_Hotel_-_Nashville_-_Tennessee_-_USA_%2810234071866%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Adam Jones from Kelowna, BC, Canada",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "date": "2013-10-12 10:42",
+      "description": "Facade of Hermitage Hotel - Nashville - Tennessee - USA",
+      "credit": "Facade of Hermitage Hotel - Nashville - Tennessee - USA",
+      "changes": "Display resized to fit; no content changes."
+    },
+    "courthouse": {
+      "id": "courthouse",
+      "filename": "courthouse.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Davidson_County_Courthouse_and_Nashville_City_Hall,_Public_Square,_Nashville,_TN_(54385292138).jpg",
+      "downloadUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Davidson_County_Courthouse_and_Nashville_City_Hall%2C_Public_Square%2C_Nashville%2C_TN_%2854385292138%29.jpg/1280px-Davidson_County_Courthouse_and_Nashville_City_Hall%2C_Public_Square%2C_Nashville%2C_TN_%2854385292138%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Warren LeMay from Chicago, IL, United States",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "date": "2024-05-28 18:07",
+      "description": "Built in 1936-1937, this Classical Revival-style building was designed by Hirons and Dennison and overseen by Emmons H. Woolwine to serve as the Davidson County Courthouse and Nashville City Hall. The building is clad in limestone with a doric colonnade at the upper section of the front facade, decorative reliefs, a setback rooftop penthouse, metal-frame windows, brass grilles and doors at the main entrance, and a plaza and stone terrace in front of the building. The building was listed on the National Register of Historic Places in 1987. Today, the building remains in use as a county courthouse and the city hall of Nashville.",
+      "credit": "Davidson County Courthouse and Nashville City Hall, Public Square, Nashville, TN",
+      "changes": "Display resized to fit; no content changes."
+    },
+    "courthouse-second": {
+      "id": "courthouse-second",
+      "filename": "courthouse-second.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Davidson_County_Courthouse_and_Nashville_City_Hall,_Public_Square,_Nashville,_TN_(54385435100).jpg",
+      "downloadUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Davidson_County_Courthouse_and_Nashville_City_Hall%2C_Public_Square%2C_Nashville%2C_TN_%2854385435100%29.jpg/1280px-Davidson_County_Courthouse_and_Nashville_City_Hall%2C_Public_Square%2C_Nashville%2C_TN_%2854385435100%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Warren LeMay from Chicago, IL, United States",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "date": "2024-05-28 18:06",
+      "description": "Built in 1936-1937, this Classical Revival-style building was designed by Hirons and Dennison and overseen by Emmons H. Woolwine to serve as the Davidson County Courthouse and Nashville City Hall. The building is clad in limestone with a doric colonnade at the upper section of the front facade, decorative reliefs, a setback rooftop penthouse, metal-frame windows, brass grilles and doors at the main entrance, and a plaza and stone terrace in front of the building. The building was listed on the National Register of Historic Places in 1987. Today, the building remains in use as a county courthouse and the city hall of Nashville.",
+      "credit": "Davidson County Courthouse and Nashville City Hall, Public Square, Nashville, TN",
+      "changes": "Display resized to fit; no content changes."
+    },
+    "courthouse-postcard": {
+      "id": "courthouse-postcard",
+      "filename": "courthouse-postcard.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Davidson_County_Court_House_and_City_Hall,_Nashville,_Tenn_(74040).jpg",
+      "downloadUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Davidson_County_Court_House_and_City_Hall%2C_Nashville%2C_Tenn_%2874040%29.jpg/1280px-Davidson_County_Court_House_and_City_Hall%2C_Nashville%2C_Tenn_%2874040%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Pub. by Southern Latex Co., Nashville, Tenn. \"Tichnor Quality Views,\" Reg. U. S. Pat. Off. Made Only by Tichnor Bros., Inc., Boston, Mass.",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "date": "between circa 1930 and circa 1945 date QS:P,+1950-00-00T00:00:00Z/7,P1319,+1930-00-00T00:00:00Z/9,P1326,+1945-00-00T00:00:00Z/9,P1480,Q5727902",
+      "description": "Title: Davidson County Court House and City Hall, Nashville, Tenn. Subjects: Courthouses; City & town halls Places: Tennessee > Davidson (county) > Nashville-Davidson Notes: Title from item. Extent: 1 print (postcard) : linen texture, color ; 3 1/2 x 5 1/2 in. Accession #: 06_10_019604",
+      "credit": "Boston Public Library Tichnor Brothers collection #74040",
+      "changes": "Display resized to fit; no content changes."
+    }
+  },
+  "mapping": {
+    "church": [
+      "nash-smith",
+      "church-present"
+    ],
+    "rosa-parks": [
+      "rosa-parks-one",
+      "rosa-parks-two"
+    ],
+    "library": [
+      "library-front",
+      "library-2023"
+    ],
+    "cross-keys": [
+      "hermitage",
+      "rosa-parks-two"
+    ],
+    "fifth-avenue": [
+      "rodney-powell",
+      "woolworth",
+      "woolworth-2021"
+    ],
+    "courthouse": [
+      "courthouse",
+      "courthouse-postcard",
+      "nash-smith"
+    ],
+    "jail": [
+      "courthouse-second",
+      "courthouse-postcard"
+    ]
+  }
+}

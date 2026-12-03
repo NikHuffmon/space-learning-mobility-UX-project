@@ -1,3 +1,31 @@
+# Presentation update: sourced photographs
+
+The visitor-facing chapter now includes 13 sourced photographs/postcards, rotating carousels, reader-focused historical summaries, and photo-credit galleries. Internal migration notes are retained in `docs/research/` rather than shown to visitors. Every stop's image captions distinguish historical photos, modern views, and contextual imagery. Images are served locally from `public/images/nashville/`.
+
+Current photo and content types are defined in `src/stories.ts`. Edit a photo's `src`, `caption`, `kind`, `author`, `sourceUrl`, `license`, and `licenseUrl` when swapping it. The earlier missing-photo schema documented below is superseded; the developer source records remain in `docs/research/original-tour-records.json`.
+
+Run `npm run dev` to preview and `npm run build` to check the production build. Consult `docs/research/presentation-handoff.txt` for outstanding historical questions and substitutions.
+
+---
+
+# Nashville civil rights archive chapter
+
+## Vanderbilt color treatment
+
+The interface uses Vanderbilt black (#1C1C1C), white, and cream (#F5F3EF). SLaMLab is flat gold (#CFAE70) on a black badge. Selected map circles and stop numbers use a restrained metallic gradient (#FEEEB6 → #CFAE70 → #B49248) with black text and a dark outline. Unselected circles are black with white numbers. Gold is reserved for identity and selected states; regular text stays black. Palette source: https://brand.vanderbilt.edu/color/.
+
+## December 2026 update
+
+The app now contains seven editorial landmark cards grouping all 29 numbered records in the recovered Downtown Civil Rights Tour (map 34). `src/stories.ts` preserves the original marker ids, tour text, original icon filenames, and expected image filenames. The compact **All stops** dock opens a keyboard-accessible dialog instead of a long horizontal menu. Courthouse/jail markers combine when their screen positions overlap.
+
+Historical image files are missing in the supplied research folder, so the app deliberately displays **Archive image requested** cards rather than broken links or unrelated photographs. To replace a requested image, add the licensed file under `public/images/`, set that photo's `src` to `import.meta.env.BASE_URL + 'images/your-file.jpg'`, set `missing: false`, and update its alt text and caption. Keep the other provenance fields intact. Autoplay starts paused while the chapter is in review.
+
+Dates, historic-site coordinates, original icon choices, and publication permissions await professor review. In the map card, **Sources & notes** shows the original records and questions for each place. The dashed line shows narrative order, not verified walking directions. The local `filesFromProfessor/` folder is ignored by Git and is not a website asset folder.
+
+Run `npm install`, `npm run dev` locally. Run `npm run build` before publishing through the existing GitHub Actions workflow. No hosting or repository settings changed in this update.
+
+---
+
 # Nashville · Stories of a Movement
 
 A React + TypeScript + Vite starter for a student storytelling project. Leaflet provides the interactive map; GitHub Pages can host the entire production build. No API key, database, or paid map subscription is required for this prototype.

@@ -1,0 +1,13 @@
+PRESENTATION CONTENT HANDOFF — December 2, 2026
+
+Seven visitor-facing stops now contain 13 unique sourced images, used in 16 carousel placements. Original research is preserved in docs/research/original-tour-records.json and photo-substitutions.json. The public interface no longer renders WordPress/map ids, migration language, missing-image notices, or internal review notes.
+
+The period images depict Diane Nash with Kelly Miller Smith (April 9, 1960) and Rodney Powell with participants at Walgreens (March 25, 1960). Modern church photographs depict the later congregation building, not the former organizing site. Cross Keys and jail photos are explicitly contextual, not depictions of the restaurant or historic cells. The circa 1930–1945 courthouse postcard predates the march.
+
+Historical and coordinate questions remain for professor review. Do not treat a polished visitor interface as historical sign-off. In particular, reconcile the Cross Keys location in the legacy tour with Nashville Sites, and confirm former church/jail placements and the April 19/20/21 conflicts. No source assets were renamed to imply they were the original requested files.
+
+Photo source and license details: public/images/nashville/credits.json and each stop's photo fields. The downloaded versions are locally served; no runtime Wikimedia hotlinking is needed. Core developer research is not bundled into the Vite website, though it can be included in the repository.
+
+To swap a photograph: edit src/stories.ts and set its local src, descriptive caption, image kind, author, sourceUrl, license, and licenseUrl. Do not label a modern or context photograph as a photograph of the 1960 event.
+
+The existing GitHub Pages workflow and Vanderbilt palette remain in place. No GitHub push was performed.
