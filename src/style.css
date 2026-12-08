@@ -149,3 +149,7 @@ button:focus-visible,a:focus-visible,[tabindex]:focus-visible{outline:2px solid 
 @media(prefers-reduced-motion:reduce){.chapter-chevron{transition:none}}
 
 .story-navigation{flex-wrap:wrap;align-items:center;column-gap:14px;row-gap:4px}.story-navigation .back-to-first{font-size:12px;text-decoration:underline;text-underline-offset:4px}.dock-actions{flex-shrink:0}
+
+/* Keep educator resources visible without squeezing the branding on laptops. */
+@media(max-width:1250px){header{height:auto;min-height:90px;flex-wrap:wrap;row-gap:12px;padding-top:16px;padding-bottom:16px}header nav{width:100%;flex-wrap:wrap;gap:8px 22px;justify-content:flex-end}}
+@media(max-width:720px){header nav{justify-content:flex-start}}

@@ -3,6 +3,7 @@ import L from 'leaflet';
 import { createPortal } from 'react-dom';
 import { allStops as stops } from './stories';
 import { createRoutePainter } from './routeAnimation';
+import { overviewOptions } from './mapOverview';
 
 export default function MapView({active, visibleIndices, select, reset}: {active:number; visibleIndices:number[]; select:(i:number)=>void; reset:number}) {
   const container = useRef<HTMLDivElement>(null);
@@ -15,12 +16,14 @@ export default function MapView({active, visibleIndices, select, reset}: {active
   const routeSvg=useRef<SVGSVGElement>(null);
   const routePath=useRef<SVGPathElement>(null);
   const initialView=useRef(true);
+  const overviewMode=useRef(true);
   const selectRef = useRef(select); selectRef.current = select;
   const redraw = useRef<()=>void>(()=>{});
   const [tileError,setTileError] = useState(false);
   const [routePane,setRoutePane]=useState<HTMLElement|null>(null);
   // Group clicks and Previous/Next share the same camera target and motion.
   const focusStop=(instance:L.Map,index:number)=>{
+    overviewMode.current=false;
     instance.stop();
     // Trial: one navigation scale for the entire selected section. Compute it
     // from the closest pair, independent of the selected stop or manual zoom.
@@ -33,22 +36,27 @@ export default function MapView({active, visibleIndices, select, reset}: {active
     else instance.panTo(stops[index].coordinates,{animate,duration:.8,easeLinearity:.25});
   };
   const educationView=()=>visibleRef.current.length>0&&visibleRef.current.every(i=>stops[i].collection==='education');
-  const educationOverview=(instance:L.Map,animate:boolean)=>{
+  const showOverview=(instance:L.Map,animate:boolean)=>{
+    overviewMode.current=true;
+    instance.stop();
+    instance.invalidateSize({pan:false});
     const bounds=L.latLngBounds(visibleRef.current.map(i=>stops[i].coordinates));
-    const padding=L.point(60,70);
-    const fitZoom=instance.getBoundsZoom(bounds,false,padding.multiplyBy(2));
-    instance.setMinZoom(fitZoom);
-    instance.flyToBounds(bounds,{padding,maxZoom:16,animate,duration:1.2});
+    instance.flyToBounds(bounds,{...overviewOptions(instance,bounds,educationView()),animate,duration:1.2});
   };
   useEffect(()=>{
     if(!container.current)return;
     const instance=L.map(container.current,{zoomControl:false,scrollWheelZoom:true,maxZoom:19});
     map.current=instance;
     initialView.current=true;
-    const overview=()=>L.latLngBounds(visibleRef.current.map(i=>stops[i].coordinates)).pad(.8);
-    instance.fitBounds(overview());
-    const overviewZoom=()=>educationView()?instance.getBoundsZoom(L.latLngBounds(visibleRef.current.map(i=>stops[i].coordinates)),false,L.point(120,140)):Math.min(15,instance.getBoundsZoom(overview()));
-    instance.setMinZoom(overviewZoom());
+    showOverview(instance,false);
+    const manualView=()=>{overviewMode.current=false;};
+    const manualClick=(event:Event)=>{if((event.target as Element).closest('.leaflet-control-zoom'))manualView();};
+    const element=container.current;
+    element.addEventListener('wheel',manualView,{passive:true});
+    element.addEventListener('touchstart',manualView,{passive:true});
+    element.addEventListener('dblclick',manualView);
+    element.addEventListener('click',manualClick);
+    instance.on('dragstart',manualView);
     L.control.zoom({position:'topright'}).addTo(instance);
     instance.attributionControl.setPrefix('<a href="https://leafletjs.com" target="_blank" rel="noopener noreferrer" title="A JavaScript library for interactive maps">Leaflet</a>');
     instance.createPane('storyLabels').style.zIndex='650';
@@ -115,8 +123,7 @@ export default function MapView({active, visibleIndices, select, reset}: {active
       displayedMarkers.clear();
       labelPlacements.clear();
       const groups:number[][]=[];
-      if(!educationView()&&instance.getZoom()<=instance.getMinZoom())groups.push([...visibleRef.current]);
-      else {
+      {
         // Merge overlapping screen-space circles, including connected groups.
         visibleRef.current.forEach(i=>{
           const nearby=groups.filter(group=>group.some(j=>(!educationView()||((stops[i].number??0)<=5&&(stops[j].number??0)<=5))&&instance.latLngToLayerPoint(stops[i].coordinates).distanceTo(instance.latLngToLayerPoint(stops[j].coordinates))<58));
@@ -191,16 +198,15 @@ export default function MapView({active, visibleIndices, select, reset}: {active
       const size=instance.getSize();
       if(size.x===container.current.clientWidth&&size.y===container.current.clientHeight)return;
       instance.stop();
-      const wasOverview=instance.getZoom()<=instance.getMinZoom();
       const center=instance.getCenter();
       instance.invalidateSize({pan:false});
-      instance.setMinZoom(overviewZoom());
-      if(educationView()&&wasOverview){educationOverview(instance,false);renderMarkers();return;}
-      instance.setView(wasOverview?overview().getCenter():center,wasOverview?instance.getMinZoom():instance.getZoom(),{animate:false});
+      if(overviewMode.current){showOverview(instance,false);renderMarkers();return;}
+      overviewOptions(instance,L.latLngBounds(visibleRef.current.map(i=>stops[i].coordinates)),educationView());
+      instance.setView(center,instance.getZoom(),{animate:false});
       renderMarkers();
     });
     observer.observe(container.current);
-    return()=>{observer.disconnect();routePainter.dispose();window.removeEventListener('online',retryTiles);backgroundTiles.current=null;instance.remove();map.current=null;redraw.current=()=>{};};
+    return()=>{observer.disconnect();routePainter.dispose();element.removeEventListener('wheel',manualView);element.removeEventListener('touchstart',manualView);element.removeEventListener('dblclick',manualView);element.removeEventListener('click',manualClick);window.removeEventListener('online',retryTiles);backgroundTiles.current=null;instance.remove();map.current=null;redraw.current=()=>{};};
   },[]);
   useEffect(()=>{
     const instance=map.current;
@@ -209,15 +215,8 @@ export default function MapView({active, visibleIndices, select, reset}: {active
     if(initialView.current){
       initialView.current=false;
       const query=new URLSearchParams(location.hash.split('?')[1]);
-      if(educationView()&&!query.has('stop')){
-        instance.stop();
-        educationOverview(instance,false);
-        redraw.current();
-        return;
-      }
-      if(!query.has('stop')&&!query.has('theme')){
-        instance.stop();
-        instance.setView(L.latLngBounds(visibleRef.current.map(i=>stops[i].coordinates)).getCenter(),Math.max(16,instance.getMinZoom()+1),{animate:false});
+      if(!query.has('stop')){
+        showOverview(instance,false);
         redraw.current();
         return;
       }
@@ -226,12 +225,9 @@ export default function MapView({active, visibleIndices, select, reset}: {active
     if(previousSequence.current!==sequence){
       instance.stop();
       clusterSelection.current=null;
-      instance.setMinZoom(Math.min(15,instance.getBoundsZoom(L.latLngBounds(visibleIndices.map(i=>stops[i].coordinates)).pad(.8))));
       redraw.current();
       const motion={animate:!matchMedia('(prefers-reduced-motion: reduce)').matches,duration:1.2};
-      if(educationView())educationOverview(instance,motion.animate);
-      else if(visibleIndices.length===1)instance.flyTo(stops[active].coordinates,17,motion);
-      else instance.flyToBounds(L.latLngBounds(visibleIndices.map(i=>stops[i].coordinates)).pad(.45),{maxZoom:17,...motion});
+      showOverview(instance,motion.animate);
     }else if(clusterSelection.current===active){
       // The group click already positioned the camera and selected the first place.
       clusterSelection.current=null;
@@ -244,23 +240,7 @@ export default function MapView({active, visibleIndices, select, reset}: {active
   },[active,visibleIndices]);
   useEffect(()=>{
     if(reset<=0||!map.current)return;
-    if(educationView()){
-      map.current.stop();
-      educationOverview(map.current,!matchMedia('(prefers-reduced-motion: reduce)').matches);
-      return;
-    }
-    if(visibleRef.current.length>1){
-      const instance=map.current;
-      const bounds=L.latLngBounds(visibleRef.current.map(i=>stops[i].coordinates));
-      // Keep the five downtown places separate and the courthouse/jail paired.
-      // The fully collapsed minimum zoom remains available through manual zoom.
-      const fitZoom=instance.getBoundsZoom(bounds,false,L.point(80,80));
-      const zoom=Math.min(17,Math.max(instance.getMinZoom()+1,fitZoom));
-      instance.stop();
-      instance.flyTo(bounds.getCenter(),zoom,{animate:!matchMedia('(prefers-reduced-motion: reduce)').matches,duration:1.2});
-    }
-    else if(visibleRef.current.length===1)map.current.setView(stops[visibleRef.current[0]].coordinates,17);
-    else map.current.fitBounds(L.latLngBounds(visibleRef.current.map(i=>stops[i].coordinates)).pad(.45),{maxZoom:17});
+    showOverview(map.current,!matchMedia('(prefers-reduced-motion: reduce)').matches);
   },[reset]);
   return <><div className="map" ref={container} aria-label={`Draggable Nashville map with ${visibleIndices.length} story ${visibleIndices.length===1?'location':'locations'}`}/>{routePane&&createPortal(<svg ref={routeSvg} className="story-route-overlay" aria-hidden="true" style={{position:'absolute',inset:0,overflow:'visible',pointerEvents:'none'}}><path ref={routePath} className="story-route-line" fill="none" stroke="#1c1c1c" strokeWidth="3" strokeOpacity="0.7" strokeDasharray="6 9"/></svg>,routePane)}{tileError&&<div className="map-warning" role="status">Map tiles couldn’t load. Story stops still work. <button onClick={()=>backgroundTiles.current?.redraw()}>Retry map</button></div>}</>;
 }
