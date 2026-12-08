@@ -1,3 +1,5 @@
+> Update — December 7, 2026: The owner enabled Vimeo embedding. All 16 metadata checks are now allowed for the GitHub domain, and the first clip was confirmed playing on the public site. The requests below are retained as earlier research context; see professor-follow-up-dec7.md for current questions.
+
 # Professor data follow-up
 
 Prepared December 3, 2026. This is a request list for project review, not a message that has been sent.

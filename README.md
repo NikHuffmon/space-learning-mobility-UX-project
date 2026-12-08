@@ -76,7 +76,7 @@ The local `filesFromProfessor/` folder is excluded from Git. Copy only the asset
 
 ## Tiny History Desk
 
-The oral-history page preserves eight interviewees, portraits, and 16 original Vimeo clip references from the Jefferson Street Sound Museum collection. The original videos currently report access restrictions; the page explains this while public playback is being restored. Interview data lives in `src/interviews.ts`.
+The oral-history page preserves eight interviewees, portraits, and 16 original Vimeo clip references from the Jefferson Street Sound Museum collection. The owner enabled GitHub embedding in December 2026. All 16 clip references returned allowed embed metadata, and playback was confirmed for the first interview on the public site. Interview data lives in `src/interviews.ts`.
 
 See [the editing guide](docs/EDITING.md) for changing stories, sub-stories, images, video references, and project credits.
 

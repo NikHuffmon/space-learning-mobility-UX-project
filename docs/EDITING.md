@@ -22,7 +22,7 @@ Jefferson Street Sound walks, venue playlists, and other music maps should remai
 
 The page is `src/TinyHistoryDesk.tsx`; names, image paths, original page URLs, and Vimeo clip IDs are in `src/interviews.ts`. Portraits are in `public/images/tiny-history-desk/`. Each participant currently has two clips in the original order. The archive's `jesse-boyce` page actually contains Lorenzo Washington; that original URL is preserved as evidence, while the visible name follows its content.
 
-Original Vimeo embeds currently report restrictions. A direct browser check of Levert Allison's first clip also returned an unavailable page. All 16 oEmbed responses reported `domain_status_code: 403`. Ask the video owner to check visibility and embedding permissions for `nikhuffmon.github.io` and supply valid public or unlisted share URLs (including any required privacy hash), or provide approved replacement files. Do not remove the access note until playback works while signed out on the public site. Never remove privacy controls to bypass the owner’s restrictions.
+The Vimeo owner enabled GitHub embedding in December 2026. All 16 clip references returned allowed embed metadata, and Levert Allison clip 1 was confirmed playing on the public GitHub page. Domain restrictions may make localhost behave differently. If a clip fails, test its exact embed on GitHub while signed out before requesting new access. The public collection link now points to the current Vanderbilt lab site.
 
 For a replacement Vimeo clip, update its numeric ID; if the URL requires a privacy hash, extend the data and player URL accordingly. For local files, add a browser video player with captions rather than entering a filename as a Vimeo ID.
 

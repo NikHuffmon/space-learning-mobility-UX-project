@@ -1,0 +1,1066 @@
+[
+  {
+    "theme": "Education",
+    "mapId": "35",
+    "id": "345",
+    "name": "1. Military Hospital",
+    "coordinates": [
+      -86.802694,
+      36.166926
+    ],
+    "mediaUrls": [
+      "https://slam.app.vanderbilt.edu/wp-content/uploads/2019/07/1R.mp4"
+    ],
+    "localMatches": []
+  },
+  {
+    "theme": "Education",
+    "mapId": "35",
+    "id": "346",
+    "name": "2. Contraband Camp",
+    "coordinates": [
+      -86.802834,
+      36.166861
+    ],
+    "mediaUrls": [
+      "https://slam.app.vanderbilt.edu/wp-content/uploads/2019/07/gillem-300x269.jpg"
+    ],
+    "localMatches": []
+  },
+  {
+    "theme": "Education",
+    "mapId": "35",
+    "id": "347",
+    "name": "3. The Need for Education",
+    "coordinates": [
+      -86.803041,
+      36.166733
+    ],
+    "mediaUrls": [
+      "https://slam.app.vanderbilt.edu/wp-content/uploads/2019/07/2R.mp4"
+    ],
+    "localMatches": []
+  },
+  {
+    "theme": "Education",
+    "mapId": "35",
+    "id": "348",
+    "name": "4. Opening of Fisk School",
+    "coordinates": [
+      -86.803265,
+      36.166611
+    ],
+    "mediaUrls": [
+      "https://slam.app.vanderbilt.edu/wp-content/uploads/2019/07/Opening-of-Fisk-School-article-238x300.png"
+    ],
+    "localMatches": []
+  },
+  {
+    "theme": "Education",
+    "mapId": "35",
+    "id": "349",
+    "name": "5. Original Site",
+    "coordinates": [
+      -86.803665,
+      36.166506
+    ],
+    "mediaUrls": [
+      "https://slam.app.vanderbilt.edu/wp-content/uploads/2019/07/default-300x202.jpg",
+      "https://slam.app.vanderbilt.edu/wp-content/uploads/2019/07/4R.mp4"
+    ],
+    "localMatches": []
+  },
+  {
+    "theme": "Education",
+    "mapId": "35",
+    "id": "351",
+    "name": "6. Fisk Normal School",
+    "coordinates": [
+      -86.804004,
+      36.166439
+    ],
+    "mediaUrls": [
+      "https://slam.app.vanderbilt.edu/wp-content/uploads/2019/07/jb_recon_fisk_3_e-300x220.jpg",
+      "https://slam.app.vanderbilt.edu/wp-content/uploads/2019/07/3R.mp4"
+    ],
+    "localMatches": []
+  },
+  {
+    "theme": "Education",
+    "mapId": "35",
+    "id": "353",
+    "name": "7. The Little Theater",
+    "coordinates": [
+      -86.805004,
+      36.166446
+    ],
+    "mediaUrls": [
+      "https://slam.app.vanderbilt.edu/wp-content/uploads/2019/07/default-1-300x213.jpg"
+    ],
+    "localMatches": []
+  },
+  {
+    "theme": "Education",
+    "mapId": "35",
+    "id": "354",
+    "name": "8. Singing to Save Fisk",
+    "coordinates": [
+      -86.805082,
+      36.16816
+    ],
+    "mediaUrls": [
+      "https://slam.app.vanderbilt.edu/wp-content/uploads/2019/07/Painting-by-Court-Painter-300x260.jpg",
+      "https://open.spotify.com/embed/track/2hyCWt8ogQ1LoDZgUQGhkM"
+    ],
+    "localMatches": []
+  },
+  {
+    "theme": "Education",
+    "mapId": "35",
+    "id": "355",
+    "name": "9. A New Campus",
+    "coordinates": [
+      -86.804963,
+      36.168524
+    ],
+    "mediaUrls": [
+      "https://slam.app.vanderbilt.edu/wp-content/uploads/2019/07/5R.mp4"
+    ],
+    "localMatches": []
+  },
+  {
+    "theme": "Education",
+    "mapId": "35",
+    "id": "356",
+    "name": "10. Jubilee Hall",
+    "coordinates": [
+      -86.804722,
+      36.168889
+    ],
+    "mediaUrls": [
+      "https://slam.app.vanderbilt.edu/wp-content/uploads/2019/07/jubilee-hall-224x300.jpg",
+      "https://slam.app.vanderbilt.edu/wp-content/uploads/2019/07/interior-jubilee-hall-300x243.jpg"
+    ],
+    "localMatches": []
+  },
+  {
+    "theme": "Education",
+    "mapId": "35",
+    "id": "362",
+    "name": "11. Ella Sheppard Moore",
+    "coordinates": [
+      -86.80485,
+      36.169085
+    ],
+    "mediaUrls": [
+      "https://slam.app.vanderbilt.edu/wp-content/uploads/2019/07/ella-sheppard-moor-1-197x300.jpg"
+    ],
+    "localMatches": []
+  },
+  {
+    "theme": "Education",
+    "mapId": "35",
+    "id": "363",
+    "name": "12. Accreditation",
+    "coordinates": [
+      -86.804898,
+      36.169544
+    ],
+    "mediaUrls": [
+      "https://slam.app.vanderbilt.edu/wp-content/uploads/2019/07/calculus-class-300x225.jpg"
+    ],
+    "localMatches": []
+  },
+  {
+    "theme": "Education",
+    "mapId": "35",
+    "id": "364",
+    "name": "13. Charles S. Johnson: 1st Black President",
+    "coordinates": [
+      -86.805536,
+      36.169587
+    ],
+    "mediaUrls": [
+      "https://slam.app.vanderbilt.edu/wp-content/uploads/2019/07/charles-johnson-209x300.jpg"
+    ],
+    "localMatches": []
+  },
+  {
+    "theme": "Education",
+    "mapId": "35",
+    "id": "365",
+    "name": "14. John Lewis Graduates",
+    "coordinates": [
+      -86.806348,
+      36.169324
+    ],
+    "mediaUrls": [
+      "https://slam.app.vanderbilt.edu/wp-content/uploads/2019/07/john-lewis-199x300.jpg"
+    ],
+    "localMatches": []
+  },
+  {
+    "theme": "Education",
+    "mapId": "35",
+    "id": "366",
+    "name": "15. \"They Were Separate From Us\"",
+    "coordinates": [
+      -86.806208,
+      36.168871
+    ],
+    "mediaUrls": [
+      "https://slam.app.vanderbilt.edu/wp-content/uploads/2019/07/1L.mp4"
+    ],
+    "localMatches": []
+  },
+  {
+    "theme": "Education",
+    "mapId": "35",
+    "id": "367",
+    "name": "16. National Historic District",
+    "coordinates": [
+      -86.805946,
+      36.168298
+    ],
+    "mediaUrls": [
+      "https://slam.app.vanderbilt.edu/wp-content/uploads/2019/07/barracks-300x196.jpg"
+    ],
+    "localMatches": []
+  },
+  {
+    "theme": "Education",
+    "mapId": "35",
+    "id": "368",
+    "name": "17. Present Struggles and Triumphs",
+    "coordinates": [
+      -86.805481,
+      36.168477
+    ],
+    "mediaUrls": [
+      "https://slam.app.vanderbilt.edu/wp-content/uploads/2019/07/6R.mp4"
+    ],
+    "localMatches": []
+  },
+  {
+    "theme": "Education",
+    "mapId": "35",
+    "id": "369",
+    "name": "18. Annual Jubilee Celebration",
+    "coordinates": [
+      -86.805241,
+      36.166898
+    ],
+    "mediaUrls": [
+      "https://slam.app.vanderbilt.edu/wp-content/uploads/2019/07/og-singers-300x243.jpg",
+      "https://slam.app.vanderbilt.edu/wp-content/uploads/2019/07/Convocation-and-Pilgramage-232x300.jpg"
+    ],
+    "localMatches": []
+  },
+  {
+    "theme": "Education",
+    "mapId": "35",
+    "id": "370",
+    "name": "19. Fisk and Meharry: A Long-Standing Partnership",
+    "coordinates": [
+      -86.805242,
+      36.166311
+    ],
+    "mediaUrls": [
+      "https://slam.app.vanderbilt.edu/wp-content/uploads/2019/07/7R.mp4"
+    ],
+    "localMatches": []
+  },
+  {
+    "theme": "Education",
+    "mapId": "35",
+    "id": "371",
+    "name": "20. Salt Wagon Story: Origin of Meharry",
+    "coordinates": [
+      -86.805505,
+      36.166311
+    ],
+    "mediaUrls": [
+      "https://slam.app.vanderbilt.edu/wp-content/uploads/2019/07/saltwagon-300x128.jpg"
+    ],
+    "localMatches": []
+  },
+  {
+    "theme": "Education",
+    "mapId": "35",
+    "id": "372",
+    "name": "21. Origins of Meharry, Part 2",
+    "coordinates": [
+      -86.805616,
+      36.166464
+    ],
+    "mediaUrls": [
+      "https://slam.app.vanderbilt.edu/wp-content/uploads/2019/07/IMG_7689-174x300.jpg"
+    ],
+    "localMatches": []
+  },
+  {
+    "theme": "Education",
+    "mapId": "35",
+    "id": "373",
+    "name": "22. Meharry at Central Tn. College",
+    "coordinates": [
+      -86.805757,
+      36.166848
+    ],
+    "mediaUrls": [
+      "https://slam.app.vanderbilt.edu/wp-content/uploads/2019/07/CTC-300x221.jpg"
+    ],
+    "localMatches": []
+  },
+  {
+    "theme": "Education",
+    "mapId": "35",
+    "id": "374",
+    "name": "23. First Classes",
+    "coordinates": [
+      -86.805865,
+      36.16703
+    ],
+    "mediaUrls": [
+      "https://slam.app.vanderbilt.edu/wp-content/uploads/2019/07/og-buildings-300x219.jpg"
+    ],
+    "localMatches": []
+  },
+  {
+    "theme": "Education",
+    "mapId": "35",
+    "id": "375",
+    "name": "24. Mercy Hospital",
+    "coordinates": [
+      -86.806003,
+      36.16729
+    ],
+    "mediaUrls": [
+      "https://slam.app.vanderbilt.edu/wp-content/uploads/2019/07/E11666D6-9E3E-439B-9BAC-56988BB8378C-300x195.jpeg"
+    ],
+    "localMatches": []
+  },
+  {
+    "theme": "Education",
+    "mapId": "35",
+    "id": "376",
+    "name": "25. Flexner Report",
+    "coordinates": [
+      -86.806098,
+      36.167451
+    ],
+    "mediaUrls": [],
+    "localMatches": []
+  },
+  {
+    "theme": "Education",
+    "mapId": "35",
+    "id": "377",
+    "name": "26. The First Hubbard Hospital",
+    "coordinates": [
+      -86.806229,
+      36.167525
+    ],
+    "mediaUrls": [
+      "https://slam.app.vanderbilt.edu/wp-content/uploads/2019/07/G.W.-Hubbard-Hosp.-S.-Nash.-1915-300x210.jpg"
+    ],
+    "localMatches": []
+  },
+  {
+    "theme": "Education",
+    "mapId": "35",
+    "id": "378",
+    "name": "27. Independent Institution",
+    "coordinates": [
+      -86.806539,
+      36.16598
+    ],
+    "mediaUrls": [
+      "https://slam.app.vanderbilt.edu/wp-content/uploads/2019/07/Screenshot-255-300x164.png"
+    ],
+    "localMatches": []
+  },
+  {
+    "theme": "Education",
+    "mapId": "35",
+    "id": "379",
+    "name": "28. Sharing with Fisk",
+    "coordinates": [
+      -86.807538,
+      36.165653
+    ],
+    "mediaUrls": [
+      "https://slam.app.vanderbilt.edu/wp-content/uploads/2019/07/library-300x229.jpg"
+    ],
+    "localMatches": []
+  },
+  {
+    "theme": "Education",
+    "mapId": "35",
+    "id": "380",
+    "name": "29. Dr. Harold West: 1st Black President",
+    "coordinates": [
+      -86.807338,
+      36.166043
+    ],
+    "mediaUrls": [
+      "https://slam.app.vanderbilt.edu/wp-content/uploads/2019/07/Dr.-Harold-West-271x300.jpg"
+    ],
+    "localMatches": []
+  },
+  {
+    "theme": "Education",
+    "mapId": "35",
+    "id": "381",
+    "name": "30. An Impressive Contribution",
+    "coordinates": [
+      -86.80697,
+      36.166095
+    ],
+    "mediaUrls": [
+      "https://slam.app.vanderbilt.edu/wp-content/uploads/2019/07/Screenshot-257-300x64.png"
+    ],
+    "localMatches": []
+  },
+  {
+    "theme": "Education",
+    "mapId": "35",
+    "id": "382",
+    "name": "31. \"They Were Good to Us\"",
+    "coordinates": [
+      -86.806717,
+      36.166142
+    ],
+    "mediaUrls": [
+      "https://slam.app.vanderbilt.edu/wp-content/uploads/2019/07/2L.mp4"
+    ],
+    "localMatches": []
+  },
+  {
+    "theme": "Education",
+    "mapId": "35",
+    "id": "383",
+    "name": "32. A New Hospital: Nashville General",
+    "coordinates": [
+      -86.806463,
+      36.166186
+    ],
+    "mediaUrls": [
+      "https://slam.app.vanderbilt.edu/wp-content/uploads/2019/07/nashville-general-300x199.jpg"
+    ],
+    "localMatches": []
+  },
+  {
+    "theme": "JSS Walk",
+    "mapId": "26",
+    "id": "159",
+    "name": "Video: A Drive Down Historic Jefferson Street",
+    "coordinates": [
+      -86.809584,
+      36.16908
+    ],
+    "mediaUrls": [
+      "https://www.youtube.com/embed/Xn_afnoxu6M"
+    ],
+    "localMatches": []
+  },
+  {
+    "theme": "JSS Walk",
+    "mapId": "26",
+    "id": "160",
+    "name": "Show you around the neighborhood - Zimmern",
+    "coordinates": [
+      -86.812646,
+      36.168676
+    ],
+    "mediaUrls": [
+      "https://player.vimeo.com/video/291183307",
+      "https://www.travelchannel.com/videos/jefferson-street-sound-0249762"
+    ],
+    "localMatches": []
+  },
+  {
+    "theme": "JSS Walk",
+    "mapId": "26",
+    "id": "167",
+    "name": "Del Morocco Club",
+    "coordinates": [
+      -86.813465,
+      36.168431
+    ],
+    "mediaUrls": [
+      "http://www.rockandrollgps.com/jimi-hendrix-in-nashville/",
+      "https://i1.wp.com/www.rockandrollgps.com/wp-content/uploads/2014/07/jimi-hendrix-nashville-9.png?w=632"
+    ],
+    "localMatches": []
+  },
+  {
+    "theme": "JSS Walk",
+    "mapId": "26",
+    "id": "174",
+    "name": "Black Diamond Club Playlist",
+    "coordinates": [
+      -86.817487,
+      36.1682
+    ],
+    "mediaUrls": [
+      "https://open.spotify.com/embed/user/hallrp/playlist/0YUYgHToNogVd6AfUwNGuf?si=n9Z6UAxbSxyKxhV3K-oBOA"
+    ],
+    "localMatches": []
+  },
+  {
+    "theme": "JSS Walk",
+    "mapId": "26",
+    "id": "178",
+    "name": "Del Morocco Club Playlist",
+    "coordinates": [
+      -86.813412,
+      36.168436
+    ],
+    "mediaUrls": [
+      "https://open.spotify.com/embed/user/hallrp/playlist/3E1z47PVcZ0cS7zQCSI6pU?si=XGRnU316SnmDXV5SrCnrLQ"
+    ],
+    "localMatches": []
+  },
+  {
+    "theme": "JSS Walk",
+    "mapId": "26",
+    "id": "241",
+    "name": "Jefferson St. Sound Recording Studio",
+    "coordinates": [
+      -86.809905,
+      36.169179
+    ],
+    "mediaUrls": [
+      "http://slam.app.vanderbilt.edu/wp-content/uploads/2018/11/jsstour2015-hd-picture27.jpg",
+      "http://jeffersonstreetsound.com/new-record-label-bring-music-back-to-jefferson-street/",
+      "http://archive.tennessean.com/article/20131024/BUSINESS06/310240041/New-record-label-looks-bring-music-back-Jefferson-Street"
+    ],
+    "localMatches": []
+  },
+  {
+    "theme": "JSS Walk",
+    "mapId": "26",
+    "id": "256",
+    "name": "1. Back in the Day",
+    "coordinates": [
+      -86.80987,
+      36.169144
+    ],
+    "mediaUrls": [
+      "https://www.allmusic.com/artist/marion-james-mn0000231250",
+      "https://slam.app.vanderbilt.edu/wp-content/uploads/2019/03/Back-in-the-Day-Marion-James-295x300.jpg",
+      "https://slam.app.vanderbilt.edu/wp-content/uploads/2019/03/02-Back-in-the-Day-Radio-Version.mp3"
+    ],
+    "localMatches": [
+      "filesFromProfessor\\2019\\03\\Back-in-the-Day-Marion-James-295x300.jpg",
+      "filesFromProfessor\\2019\\03\\02-Back-in-the-Day-Radio-Version.mp3"
+    ]
+  },
+  {
+    "theme": "JSS Walk",
+    "mapId": "26",
+    "id": "257",
+    "name": "Night Clubbin' on Jefferson",
+    "coordinates": [
+      -86.810038,
+      36.169234
+    ],
+    "mediaUrls": [
+      "https://slam.app.vanderbilt.edu/wp-content/uploads/2018/10/Tree-Diagram.-Jefferson-Street-Sound.-Back-in-the-Day-Shaping-Tomorrow.-Night-Clubbin-on-Historical-Jefferson-Street.-663x1024.jpg"
+    ],
+    "localMatches": []
+  },
+  {
+    "theme": "JSS Walk",
+    "mapId": "26",
+    "id": "260",
+    "name": "14. Black Diamond Nightclub",
+    "coordinates": [
+      -86.817351,
+      36.168125
+    ],
+    "mediaUrls": [
+      "https://slam.app.vanderbilt.edu/wp-content/uploads/2019/03/TS14-_Black-Diamond-Club_-1.mp3",
+      "http://slam.app.vanderbilt.edu/wp-content/uploads/2018/11/jsstour2015-hd-picture3",
+      "http://slam.app.vanderbilt.edu/wp-content/uploads/2018/11/jsstour2015-hd-picture3.jpg",
+      "https://www.youtube.com/watch?v=MhmtYcclbaQ"
+    ],
+    "localMatches": [
+      "filesFromProfessor\\2019\\03\\TS14-_Black-Diamond-Club_-1.mp3"
+    ]
+  },
+  {
+    "theme": "JSS Walk",
+    "mapId": "26",
+    "id": "261",
+    "name": "16. This is the Great Club Baron",
+    "coordinates": [
+      -86.817806,
+      36.168085
+    ],
+    "mediaUrls": [
+      "https://slam.app.vanderbilt.edu/wp-content/uploads/2019/03/TS16-_The-Great-Club-Baron_-1.mp3",
+      "http://slam.app.vanderbilt.edu/wp-content/uploads/2018/11/jsstour2015-hd-picture4",
+      "http://slam.app.vanderbilt.edu/wp-content/uploads/2018/11/jsstour2015-hd-picture4.jpg",
+      "http://www.nashvillescene.com/nashville/scuffling/Content?oid=1180977)"
+    ],
+    "localMatches": [
+      "filesFromProfessor\\2019\\03\\TS16-_The-Great-Club-Baron_-1.mp3"
+    ]
+  },
+  {
+    "theme": "JSS Walk",
+    "mapId": "26",
+    "id": "264",
+    "name": "21. Now this church",
+    "coordinates": [
+      -86.819389,
+      36.167963
+    ],
+    "mediaUrls": [
+      "https://slam.app.vanderbilt.edu/wp-content/uploads/2019/03/TS21-_Now-This-Church_-1.mp3",
+      "http://slam.app.vanderbilt.edu/wp-content/uploads/2018/11/jsstour2015-hd-picture7",
+      "http://slam.app.vanderbilt.edu/wp-content/uploads/2018/11/jsstour2015-hd-picture7.jpg"
+    ],
+    "localMatches": [
+      "filesFromProfessor\\2019\\03\\TS21-_Now-This-Church_-1.mp3"
+    ]
+  },
+  {
+    "theme": "JSS Walk",
+    "mapId": "26",
+    "id": "265",
+    "name": "25. Got Two Wives Off This Street",
+    "coordinates": [
+      -86.820738,
+      36.167832
+    ],
+    "mediaUrls": [
+      "http://slam.app.vanderbilt.edu/wp-content/uploads/2018/11/jsstour2015-hd-picture8",
+      "http://slam.app.vanderbilt.edu/wp-content/uploads/2018/11/jsstour2015-hd-picture8.jpg",
+      "https://slam.app.vanderbilt.edu/wp-content/uploads/2019/03/TS25-_two-wives-off-of-this-street_.m4a"
+    ],
+    "localMatches": []
+  },
+  {
+    "theme": "JSS Walk",
+    "mapId": "26",
+    "id": "266",
+    "name": "27. Interesting Shop",
+    "coordinates": [
+      -86.820512,
+      36.167487
+    ],
+    "mediaUrls": [
+      "https://slam.app.vanderbilt.edu/wp-content/uploads/2019/03/TS27-_This-Has-Always-Been-An-Interesting-Shop_-1.mp3",
+      "http://slam.app.vanderbilt.edu/wp-content/uploads/2018/11/jsstour2015-hd-picture9",
+      "http://slam.app.vanderbilt.edu/wp-content/uploads/2018/11/jsstour2015-hd-picture9.jpg"
+    ],
+    "localMatches": [
+      "filesFromProfessor\\2019\\03\\TS27-_This-Has-Always-Been-An-Interesting-Shop_-1.mp3"
+    ]
+  },
+  {
+    "theme": "JSS Walk",
+    "mapId": "26",
+    "id": "267",
+    "name": "23. How old were you...",
+    "coordinates": [
+      -86.820467,
+      36.167671
+    ],
+    "mediaUrls": [
+      "http://slam.app.vanderbilt.edu/wp-content/uploads/2018/11/jsstour2015-hd-picture11",
+      "http://slam.app.vanderbilt.edu/wp-content/uploads/2018/11/jsstour2015-hd-picture11.jpg",
+      "http://slam.app.vanderbilt.edu/wp-content/uploads/2018/11/jsstour2015-audio7.mp3"
+    ],
+    "localMatches": []
+  },
+  {
+    "theme": "JSS Walk",
+    "mapId": "26",
+    "id": "268",
+    "name": "24. Going for a walk",
+    "coordinates": [
+      -86.820723,
+      36.167848
+    ],
+    "mediaUrls": [
+      "http://slam.app.vanderbilt.edu/wp-content/uploads/2018/11/jsstour2015-hd-picture13",
+      "http://slam.app.vanderbilt.edu/wp-content/uploads/2018/11/jsstour2015-hd-picture13.jpg",
+      "http://slam.app.vanderbilt.edu/wp-content/uploads/2018/11/jsstour2015-audio8.mp3"
+    ],
+    "localMatches": []
+  },
+  {
+    "theme": "JSS Walk",
+    "mapId": "26",
+    "id": "269",
+    "name": "18. Upstairs at Club Baron",
+    "coordinates": [
+      -86.818075,
+      36.168215
+    ],
+    "mediaUrls": [
+      "https://slam.app.vanderbilt.edu/wp-content/uploads/2019/03/TS18-_Did-You-Play-Upstairs__-1.mp3",
+      "http://slam.app.vanderbilt.edu/wp-content/uploads/2018/11/jsstour2015-hd-picture14",
+      "http://slam.app.vanderbilt.edu/wp-content/uploads/2018/11/jsstour2015-hd-picture14.jpg"
+    ],
+    "localMatches": [
+      "filesFromProfessor\\2019\\03\\TS18-_Did-You-Play-Upstairs__-1.mp3"
+    ]
+  },
+  {
+    "theme": "JSS Walk",
+    "mapId": "26",
+    "id": "270",
+    "name": "2. Back Then ",
+    "coordinates": [
+      -86.810218,
+      36.169049
+    ],
+    "mediaUrls": [
+      "https://slam.app.vanderbilt.edu/wp-content/uploads/2019/03/TS02-_Back-Then_-1.mp3",
+      "https://slam.app.vanderbilt.edu/wp-content/uploads/2018/11/jsstour2015-hd-picture6-300x200.jpg"
+    ],
+    "localMatches": [
+      "filesFromProfessor\\2019\\03\\TS02-_Back-Then_-1.mp3"
+    ]
+  },
+  {
+    "theme": "JSS Walk",
+    "mapId": "26",
+    "id": "271",
+    "name": "3. A Change is Gonna Come",
+    "coordinates": [
+      -86.811007,
+      36.168936
+    ],
+    "mediaUrls": [
+      "https://slam.app.vanderbilt.edu/wp-content/uploads/2019/03/TS03-Sam-Cooke-A-Change-Is-Gonna-Come.mp3",
+      "https://slam.app.vanderbilt.edu/wp-content/uploads/2019/03/Cooke-A-Change-300x300.jpg"
+    ],
+    "localMatches": [
+      "filesFromProfessor\\2019\\03\\TS03-Sam-Cooke-A-Change-Is-Gonna-Come.mp3",
+      "filesFromProfessor\\2019\\03\\Cooke-A-Change-300x300.jpg"
+    ]
+  },
+  {
+    "theme": "JSS Walk",
+    "mapId": "26",
+    "id": "272",
+    "name": "4. Speaker Battle",
+    "coordinates": [
+      -86.811349,
+      36.168895
+    ],
+    "mediaUrls": [
+      "https://slam.app.vanderbilt.edu/wp-content/uploads/2019/03/TS04-_Speaker-Battle_-1.mp3",
+      "https://slam.app.vanderbilt.edu/wp-content/uploads/2018/11/jsstour2015-thmb-picture1.png"
+    ],
+    "localMatches": [
+      "filesFromProfessor\\2019\\03\\TS04-_Speaker-Battle_-1.mp3"
+    ]
+  },
+  {
+    "theme": "JSS Walk",
+    "mapId": "26",
+    "id": "273",
+    "name": "5. Shake and Vibrate",
+    "coordinates": [
+      -86.812165,
+      36.16879
+    ],
+    "mediaUrls": [
+      "https://slam.app.vanderbilt.edu/wp-content/uploads/2019/03/TS05-Sir-Lattimore-Brown-Shake-and-Vibrate.mp3",
+      "https://slam.app.vanderbilt.edu/wp-content/uploads/2019/03/lattimore-brown-268x300.jpg"
+    ],
+    "localMatches": [
+      "filesFromProfessor\\2019\\03\\TS05-Sir-Lattimore-Brown-Shake-and-Vibrate.mp3",
+      "filesFromProfessor\\2019\\03\\lattimore-brown-268x300.jpg"
+    ]
+  },
+  {
+    "theme": "JSS Walk",
+    "mapId": "26",
+    "id": "274",
+    "name": "6. Del Morocco Club",
+    "coordinates": [
+      -86.813416,
+      36.168485
+    ],
+    "mediaUrls": [
+      "https://slam.app.vanderbilt.edu/wp-content/uploads/2019/03/TS06-_Del-Morocco_-1.mp3",
+      "https://slam.app.vanderbilt.edu/wp-content/uploads/2018/10/Group3.2-300x143.png"
+    ],
+    "localMatches": [
+      "filesFromProfessor\\2019\\03\\TS06-_Del-Morocco_-1.mp3"
+    ]
+  },
+  {
+    "theme": "JSS Walk",
+    "mapId": "26",
+    "id": "275",
+    "name": "11. Rainy Day Dream Away",
+    "coordinates": [
+      -86.816483,
+      36.168276
+    ],
+    "mediaUrls": [
+      "https://slam.app.vanderbilt.edu/wp-content/uploads/2019/03/TS06.5-Jimi-Hendrix-Rainy-Day-Dream-Away.mp3",
+      "https://slam.app.vanderbilt.edu/wp-content/uploads/2019/03/rainy-day-hendrix.jpg"
+    ],
+    "localMatches": [
+      "filesFromProfessor\\2019\\03\\TS06.5-Jimi-Hendrix-Rainy-Day-Dream-Away.mp3",
+      "filesFromProfessor\\2019\\03\\rainy-day-hendrix.jpg"
+    ]
+  },
+  {
+    "theme": "JSS Walk",
+    "mapId": "26",
+    "id": "276",
+    "name": "7. Movers and Shakers",
+    "coordinates": [
+      -86.813669,
+      36.168582
+    ],
+    "mediaUrls": [
+      "https://slam.app.vanderbilt.edu/wp-content/uploads/2019/03/TS07-_Movers-and-Shakers_-1.mp3",
+      "https://slam.app.vanderbilt.edu/wp-content/uploads/2018/10/00099-300x220.jpg"
+    ],
+    "localMatches": [
+      "filesFromProfessor\\2019\\03\\TS07-_Movers-and-Shakers_-1.mp3"
+    ]
+  },
+  {
+    "theme": "JSS Walk",
+    "mapId": "26",
+    "id": "277",
+    "name": "8. Nobody knows the trouble I've seen",
+    "coordinates": [
+      -86.815112,
+      36.168422
+    ],
+    "mediaUrls": [
+      "https://slam.app.vanderbilt.edu/wp-content/uploads/2019/03/TS08-The-Fisk-Jubilee-Singers-Nobody-Knows-The-Trouble-I-See.mp3",
+      "https://slam.app.vanderbilt.edu/wp-content/uploads/2019/03/wade-in-the-water-300x300.jpg"
+    ],
+    "localMatches": [
+      "filesFromProfessor\\2019\\03\\TS08-The-Fisk-Jubilee-Singers-Nobody-Knows-The-Trouble-I-See.mp3",
+      "filesFromProfessor\\2019\\03\\wade-in-the-water-300x300.jpg"
+    ]
+  },
+  {
+    "theme": "JSS Walk",
+    "mapId": "26",
+    "id": "278",
+    "name": "9. The Interstate",
+    "coordinates": [
+      -86.815644,
+      36.16833
+    ],
+    "mediaUrls": [
+      "https://slam.app.vanderbilt.edu/wp-content/uploads/2019/03/TS09-_The-Interstate_-1.mp3",
+      "https://slam.app.vanderbilt.edu/wp-content/uploads/2018/10/00098-300x215.jpg"
+    ],
+    "localMatches": [
+      "filesFromProfessor\\2019\\03\\TS09-_The-Interstate_-1.mp3"
+    ]
+  },
+  {
+    "theme": "JSS Walk",
+    "mapId": "26",
+    "id": "279",
+    "name": "10. Foxey Lady",
+    "coordinates": [
+      -86.816075,
+      36.168275
+    ],
+    "mediaUrls": [
+      "https://slam.app.vanderbilt.edu/wp-content/uploads/2019/03/TS10-Jimi-Hendrix-Foxey-Lady.mp3",
+      "https://slam.app.vanderbilt.edu/wp-content/uploads/2019/03/foxey-lady-henrix-300x300.jpg"
+    ],
+    "localMatches": [
+      "filesFromProfessor\\2019\\03\\TS10-Jimi-Hendrix-Foxey-Lady.mp3",
+      "filesFromProfessor\\2019\\03\\foxey-lady-henrix-300x300.jpg"
+    ]
+  },
+  {
+    "theme": "JSS Walk",
+    "mapId": "26",
+    "id": "280",
+    "name": "12. Walk Out Here All Night",
+    "coordinates": [
+      -86.816941,
+      36.168177
+    ],
+    "mediaUrls": [
+      "https://slam.app.vanderbilt.edu/wp-content/uploads/2019/03/TS12-_walk-out-here-all-night_.mp3",
+      "https://slam.app.vanderbilt.edu/wp-content/uploads/2018/11/jsstour2015-hd-picture11-300x200.jpg"
+    ],
+    "localMatches": [
+      "filesFromProfessor\\2019\\03\\TS12-_walk-out-here-all-night_.mp3"
+    ]
+  },
+  {
+    "theme": "JSS Walk",
+    "mapId": "26",
+    "id": "281",
+    "name": "13. You Can Make It If You Try",
+    "coordinates": [
+      -86.81709,
+      36.168161
+    ],
+    "mediaUrls": [
+      "https://slam.app.vanderbilt.edu/wp-content/uploads/2019/03/TS13-Gene-Allison-You-Can-Make-It-If-You-Try-.mp3",
+      "https://slam.app.vanderbilt.edu/wp-content/uploads/2019/03/make-it-if-you-try-gene-allison-300x292.jpg"
+    ],
+    "localMatches": [
+      "filesFromProfessor\\2019\\03\\TS13-Gene-Allison-You-Can-Make-It-If-You-Try-.mp3",
+      "filesFromProfessor\\2019\\03\\make-it-if-you-try-gene-allison-300x292.jpg"
+    ]
+  },
+  {
+    "theme": "JSS Walk",
+    "mapId": "26",
+    "id": "282",
+    "name": "15. I Don't Care Who Knows",
+    "coordinates": [
+      -86.817729,
+      36.168113
+    ],
+    "mediaUrls": [
+      "https://slam.app.vanderbilt.edu/wp-content/uploads/2019/03/TS15-Jimmy-Church-I-Dont-Care-Who-Knows.mp3",
+      "https://slam.app.vanderbilt.edu/wp-content/uploads/2019/03/jimmy-churc-300x169.jpg"
+    ],
+    "localMatches": [
+      "filesFromProfessor\\2019\\03\\TS15-Jimmy-Church-I-Dont-Care-Who-Knows.mp3",
+      "filesFromProfessor\\2019\\03\\jimmy-churc-300x169.jpg"
+    ]
+  },
+  {
+    "theme": "JSS Walk",
+    "mapId": "26",
+    "id": "283",
+    "name": "17. Chip off the old block - Johnny Jones",
+    "coordinates": [
+      -86.81791,
+      36.168089
+    ],
+    "mediaUrls": [
+      "https://slam.app.vanderbilt.edu/wp-content/uploads/2019/03/TS17-Johnny-Jones-Chip-Off-The-Old-Block.mp3",
+      "https://slam.app.vanderbilt.edu/wp-content/uploads/2019/03/Johnny-Jones-chip-off-the-old-225x300.jpg"
+    ],
+    "localMatches": [
+      "filesFromProfessor\\2019\\03\\TS17-Johnny-Jones-Chip-Off-The-Old-Block.mp3",
+      "filesFromProfessor\\2019\\03\\Johnny-Jones-chip-off-the-old-225x300.jpg"
+    ]
+  },
+  {
+    "theme": "JSS Walk",
+    "mapId": "26",
+    "id": "284",
+    "name": "19. Sunny",
+    "coordinates": [
+      -86.81865,
+      36.168003
+    ],
+    "mediaUrls": [
+      "https://slam.app.vanderbilt.edu/wp-content/uploads/2019/03/2-09-Bobby-Hebb-Sunny-.mp3",
+      "https://slam.app.vanderbilt.edu/wp-content/uploads/2018/10/bobby-hebb-sunny.jpg"
+    ],
+    "localMatches": [
+      "filesFromProfessor\\2019\\03\\2-09-Bobby-Hebb-Sunny-.mp3"
+    ]
+  },
+  {
+    "theme": "JSS Walk",
+    "mapId": "26",
+    "id": "285",
+    "name": "20. Eyes on the Prize",
+    "coordinates": [
+      -86.819168,
+      36.167903
+    ],
+    "mediaUrls": [
+      "https://slam.app.vanderbilt.edu/wp-content/uploads/2019/03/TS20-Mavis-Staples-Eyes-On-The-Prize.mp3",
+      "https://slam.app.vanderbilt.edu/wp-content/uploads/2019/03/eyes-on-the-prize-staples-300x300.jpg"
+    ],
+    "localMatches": [
+      "filesFromProfessor\\2019\\03\\TS20-Mavis-Staples-Eyes-On-The-Prize.mp3",
+      "filesFromProfessor\\2019\\03\\eyes-on-the-prize-staples-300x300.jpg"
+    ]
+  },
+  {
+    "theme": "JSS Walk",
+    "mapId": "26",
+    "id": "286",
+    "name": "22. Wade in the Water",
+    "coordinates": [
+      -86.819624,
+      36.16786
+    ],
+    "mediaUrls": [
+      "https://slam.app.vanderbilt.edu/wp-content/uploads/2019/03/TS22-The-Fisk-Jubilee-Singers-Wade-In-The-Water.mp3",
+      "https://slam.app.vanderbilt.edu/wp-content/uploads/2019/03/wade_in_the_water-300x248.gif"
+    ],
+    "localMatches": [
+      "filesFromProfessor\\2019\\03\\TS22-The-Fisk-Jubilee-Singers-Wade-In-The-Water.mp3"
+    ]
+  },
+  {
+    "theme": "JSS Walk",
+    "mapId": "26",
+    "id": "287",
+    "name": "23. Smokin' Hot",
+    "coordinates": [
+      -86.820407,
+      36.16787
+    ],
+    "mediaUrls": [
+      "https://slam.app.vanderbilt.edu/wp-content/uploads/2019/03/TS24-Marion-James-Smokin-Hot.mp3",
+      "https://slam.app.vanderbilt.edu/wp-content/uploads/2019/03/Back-in-the-Day-Marion-James-295x300.jpg"
+    ],
+    "localMatches": [
+      "filesFromProfessor\\2019\\03\\TS24-Marion-James-Smokin-Hot.mp3",
+      "filesFromProfessor\\2019\\03\\Back-in-the-Day-Marion-James-295x300.jpg"
+    ]
+  },
+  {
+    "theme": "JSS Walk",
+    "mapId": "26",
+    "id": "288",
+    "name": "26. Any Other Way",
+    "coordinates": [
+      -86.820579,
+      36.16767
+    ],
+    "mediaUrls": [
+      "https://slam.app.vanderbilt.edu/wp-content/uploads/2019/03/TS26-Jackie-Shane-Any-Other-Way.mp3",
+      "https://slam.app.vanderbilt.edu/wp-content/uploads/2019/03/Jackie-Shane-300x225.jpg"
+    ],
+    "localMatches": [
+      "filesFromProfessor\\2019\\03\\TS26-Jackie-Shane-Any-Other-Way.mp3",
+      "filesFromProfessor\\2019\\03\\Jackie-Shane-300x225.jpg"
+    ]
+  },
+  {
+    "theme": "JSS Walk",
+    "mapId": "26",
+    "id": "289",
+    "name": "28. Back in the Day",
+    "coordinates": [
+      -86.820547,
+      36.167354
+    ],
+    "mediaUrls": [
+      "https://slam.app.vanderbilt.edu/wp-content/uploads/2019/03/TS01-Marion-James-Back-in-the-Day.mp3",
+      "https://slam.app.vanderbilt.edu/wp-content/uploads/2019/03/02-Back-in-the-Day-Radio-Version-mp3-image-300x300.jpg"
+    ],
+    "localMatches": [
+      "filesFromProfessor\\2019\\03\\TS01-Marion-James-Back-in-the-Day.mp3",
+      "filesFromProfessor\\2019\\03\\02-Back-in-the-Day-Radio-Version-mp3-image-300x300.jpg"
+    ]
+  }
+]

@@ -1,41 +1,10 @@
-DRAFT FOLLOW-UP — not sent
-
 Hi Professor,
 
-Thank you—your feedback helps clarify the direction. We have prepared a local update with a note explaining that these are recreated approximations of participant, learner, and researcher Digital Spatial Storylines from the NSF-funded Blues 2.0 project (2014–2020).
+Thank you! We confirmed that the Vimeo interview now plays on the GitHub site and updated the link back to the current Vanderbilt Tiny History Desk page.
 
-We kept the numbered circles and added sub-story filtering across the Civil Rights map, its connecting line, the stop menu, and Previous/Next navigation. For now, those group the existing seven places into organizing/community, segregation/sit-ins, the march/justice, and music/solidarity. The music group currently connects to the jail account about singing. We have not yet consolidated all 88 unique legacy records, so the next content step is to review the remaining material and add distinct stories without repeating places or accounts. Jefferson Street music walks and venue playlists can remain separate chapters.
+Yes—the GitHub site is separate and can be linked from the lab website, so Resources for Educators can remain on Vanderbilt.
 
-We also added an expand/collapse control for the reading panel and limited zooming out to a downtown overview. We incorporated your church address, Cross Keys description, and jail clarification while retaining the existing pin positions.
-
-We found the original Tiny History Desk page, eight interviewees, portraits, and 16 Vimeo clip references. A separate interview page is prepared. However, the original videos currently report privacy/embedding restrictions; the first clip we checked also could not be opened directly while signed out. Could the Vimeo account owner check public/unlisted visibility and allow embedding on nikhuffmon.github.io? Valid share URLs with any necessary privacy hashes, or approved replacement files, would let us restore playback. We have kept an access note visible so we do not suggest the videos are already playable.
-
-We can work with the image resolutions that remain available. For media permissions, what would help is an asset list showing the preferred credit and who can confirm public website use. For participant contributions, could the lab confirm whether the existing consent covers this presentation? For researcher-owned media, a confirmation of public use and attribution is useful. For third-party images or video, we need the source and its reuse terms or permission. We are not assuming that the research consent automatically covers every asset.
-
-The remaining editorial questions include the conflicting dates in the old records and which additional civil rights stories you want included. We have also prepared an editing guide so you can change narratives, photos, locations, and sub-stories without changing the layout code.
-
-For tracking down the videos, the original WordPress interview pages contain the following Vimeo references:
-
-Levert Allison: https://vimeo.com/446925075 and https://vimeo.com/446925043
-Original page reference: https://slam.app.vanderbilt.edu/levert-allison/
-Thomas Cain: https://vimeo.com/446925122 and https://vimeo.com/446925091
-Original page reference: https://slam.app.vanderbilt.edu/thomas-cain/
-Enrico Campbell: https://vimeo.com/446924965 and https://vimeo.com/446924940
-Original page reference: https://slam.app.vanderbilt.edu/enrico-campbell/
-Ed Kindall: https://vimeo.com/446925162 and https://vimeo.com/446925190
-Original page reference: https://slam.app.vanderbilt.edu/ed-kindall/
-CC Johnson: https://vimeo.com/446924849 and https://vimeo.com/446924821
-Original page reference: https://slam.app.vanderbilt.edu/cc-johnson/
-TC Serengeti: https://vimeo.com/446924878 and https://vimeo.com/446924913
-Original page reference: https://slam.app.vanderbilt.edu/tc-serengeti/
-Lucius 'Spoonman' Talley: https://vimeo.com/446925021 and https://vimeo.com/446925002
-Original page reference: https://slam.app.vanderbilt.edu/lucius-talley/
-Lorenzo Washington: https://vimeo.com/446925245 and https://vimeo.com/446925216
-Original page reference: https://slam.app.vanderbilt.edu/jesse-boyce/
-
-Please send complete share URLs with any required privacy hashes; numeric IDs alone may not restore access. If embedding cannot be restored, approved downloadable MP4 copies are another option. Captions/transcripts would also help.
-
-For the sub-stories, could you confirm the grouping and order of places, which participant accounts should remain separate, and whether remembrance locations should have their own theme? We can continue using the existing exports rather than asking you to recreate technical data.
+We found the Education/Health and JSS Walk records in the archive. Those will be the next two additions, with Education focused on the school/HBCU material and JSS following the walking stories and venues. We will work from the files already shared and send a specific list of places or media references if anything cannot be located. A remembered site list would be helpful at that point.
 
 Thank you,
 Project Team
