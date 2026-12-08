@@ -2,7 +2,7 @@
 
 An interactive storytelling website for the Space, Learning & Mobility Laboratory (SLaMLab) at Vanderbilt University. The project connects places in Nashville with the people, events, and community histories that shaped them.
 
-The current chapter explores Nashville’s civil rights movement through seven stops, with historical summaries, photographs, source links, and an interactive map.
+The Nashville collection includes Civil Rights (seven places), Education (eight stops covering school history and Nashville’s four HBCUs), and JSS Walk (eleven places with twelve spoken recordings). Each theme has its own map view and sequence.
 
 [Visit the website](https://nikhuffmon.github.io/space-learning-mobility-UX-project/)
 
@@ -111,3 +111,11 @@ Before publishing, open each page and try the map markers, All stops menu, previ
 Leaflet provides the map interface, with background tiles from OpenStreetMap. Preserve the map attribution and follow the [OpenStreetMap tile usage policy](https://operations.osmfoundation.org/policies/tiles/). The map requires an internet connection.
 
 Photograph credits and license links are included in the story data and displayed on the site. The About page provides background on SLaMLab and the broader project.
+
+## Education and JSS Walk
+
+Choose Education or JSS Walk in the map selector, or open them from Stories. The existing Civil Rights sub-stories remain available. Theme links preserve selection when refreshed or shared.
+
+Education currently uses text-led cards because the referenced media was not present in the supplied uploads. JSS Walk includes a Listen section within each place, with multiple tracks where appropriate. Playback does not start automatically, and starting a track pauses any other playing audio. Commercial song files and album art were not copied into these cards.
+
+New theme content is in `src/nashvilleThemes.ts`; spoken files are in `public/audio/jss-walk/`. Education and JSS summaries are adaptations for the new layout and should receive editorial review alongside the original source records before a final historical release. Pearl High’s legacy is represented at the current Pearl-Cohn campus, with a clear distinction from historic Pearl High at today’s MLK Magnet. The original archive event coordinates remain preserved in the research files. TSU and American Baptist College are sourced overview additions; the original five Education cards still preserve all 32 map-35 records.

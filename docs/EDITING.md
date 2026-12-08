@@ -45,3 +45,11 @@ Local edits do not change the public website. Review changes, build, then commit
 Detailed professor requests and all 16 Vimeo references are in `docs/research/professor-data-requests.md`.
 
 Filtering regression checks: run `node --test tests/substories.test.cjs` from the project root.
+
+## Education, JSS Walk, and audio
+
+Education and JSS Walk are now integrated in the main selector, not just the standalone media preview. Their data is in `src/nashvilleThemes.ts`. `allStops` in `src/stories.ts` combines the registries, while the default Civil Rights view still resolves to its original seven IDs. Theme-local `number` values keep place labels readable without renumbering Civil Rights.
+
+New theme cards can have an empty `photos` array. No empty image placeholder is rendered. Add optional `audio` entries with id, title, src, credit, and sourceUrl. Enter an unprefixed path such as `audio/jss-walk/file.mp3`; the app adds the Pages base path and release ID. Files must be present under public/. Audio renders as a Listen section under the narrative. The Club Baron card demonstrates two tracks; Lorenzo’s card demonstrates M4A support. Do not add an empty audio array merely to create a tab.
+
+The initial Education adaptation groups all 32 map-35 records into five cards. JSS initially includes 12 locally matched spoken clips across 11 places. Commercial songs and album artwork remain in research material rather than public assets. Original sourceRecordIds remain attached to each card for review. The original walking pin positions are retained; these do not establish the exact site of every historical building described in the accounts. Education now also includes a current-campus Pearl-Cohn stop (archived records 150, 151, 154) with an explicit distinction from historic Pearl High at today’s MLK Magnet. TSU and American Baptist College are sourced overview additions with no invented archive record IDs. The eight-stop theme covers all four Nashville HBCUs; its connections represent a story sequence, not a short campus walking route.

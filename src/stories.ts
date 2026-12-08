@@ -1,5 +1,7 @@
 export type Photo = { id: string; src: string; alt: string; caption: string; kind: string; author: string; license: string; licenseUrl: string; sourceUrl: string; changes: string };
-export type Stop = { id: string; title: string; location: string; date: string; coordinates: [number, number]; text: string; readerNote: string; photos: Photo[]; details: {heading:string; text:string}[]; resources:{title:string;url:string}[] };
+import { educationStops, jssStops } from './nashvilleThemes';
+export type AudioClip = {id:string;title:string;src:string;credit:string;sourceUrl:string;originalUrl?:string};
+export type Stop = { collection?:string; number?:number; sourceRecordIds?:string[]; audio?:AudioClip[]; id: string; title: string; location: string; date: string; coordinates: [number, number]; text: string; readerNote: string; photos: Photo[]; details: {heading:string; text:string}[]; resources:{title:string;url:string}[] };
 const content: Stop[] = [
   {
     "id": "church",
@@ -414,3 +416,5 @@ const content: Stop[] = [
 ];
 export const stops: Stop[] = content.map(stop=>({...stop,photos:stop.photos.map(photo=>({...photo,src:import.meta.env.BASE_URL+photo.src+'?v='+__APP_VERSION__}))}));
 
+
+export const allStops:Stop[]=[...stops,...[...educationStops,...jssStops].map(stop=>({...stop,photos:stop.photos.map(photo=>({...photo,src:import.meta.env.BASE_URL+photo.src+'?v='+__APP_VERSION__}))}))].map(stop=>({...stop,audio:stop.audio?.map(clip=>({...clip,src:import.meta.env.BASE_URL+clip.src+'?v='+__APP_VERSION__}))}));
