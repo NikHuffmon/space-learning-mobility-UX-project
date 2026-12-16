@@ -6,6 +6,10 @@ The Nashville collection includes Civil Rights (seven places), Education (eight 
 
 [Visit the website](https://nikhuffmon.github.io/space-learning-mobility-UX-project/)
 
+## Starting another map story
+
+The [templates folder](templates/README.md) contains a standalone starter, walking and regional examples, sample media, and a field guide for editing content and publishing a new site. It can be copied into its own repository without changing this Nashville collection.
+
 ## Exploring the site
 
 The site includes Home, Explore, Stories, Tiny History Desk, and About pages. In the explorer, visitors can drag and zoom the map, select numbered markers, or choose a location from the **All stops** menu. Each stop includes a photo carousel, a short narrative, and additional details and resources. On desktop, the reading panel can expand to show larger photos and text. The map stops zooming out at a downtown overview and groups overlapping markers. Sub-story choices filter the map markers, connecting line, stop menu, and Previous/Next sequence together. The active theme is also available above the map and is preserved in shared URLs.

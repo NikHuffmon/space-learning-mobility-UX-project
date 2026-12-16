@@ -1,0 +1,16 @@
+{
+  "id": "new-place",
+  "title": "Your new place",
+  "location": "Sample place 4",
+  "date": "Add a verified date or period",
+  "coordinates": [
+    36.16,
+    -86.78
+  ],
+  "text": "Write a short introduction to this place. These are demonstration stops, not a historical account.",
+  "readerNote": "Replace this sample text and verify the location before publishing.",
+  "photos": [],
+  "audio": [],
+  "details": [],
+  "resources": []
+}

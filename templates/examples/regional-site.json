@@ -1,0 +1,296 @@
+{
+  "schemaVersion": 1,
+  "site": {
+    "title": "Regional Story Template",
+    "tagline": "Places, people, and stories",
+    "introduction": "A reusable map story from SLaMLab at Vanderbilt University.",
+    "homeTitle": "One region. Many stories.",
+    "homeDescription": "Replace this introduction with the people, places, and questions your project explores.",
+    "organization": "SLaMLab · Vanderbilt University",
+    "organizationUrl": "https://lab.vanderbilt.edu/slamstories/",
+    "resourcesUrl": "https://lab.vanderbilt.edu/slamstories/resources-for-educators/",
+    "accentColor": "#cfae70",
+    "inkColor": "#1c1c1c",
+    "aboutTitle": "About this story",
+    "aboutParagraphs": [
+      "Describe the project, its authors, and the people who contributed to it.",
+      "Explain how sources were selected, how locations were interpreted, and any limitations readers should know about."
+    ]
+  },
+  "map": {
+    "label": "Interactive story map",
+    "grouping": "by-group",
+    "stopZoom": 17,
+    "maxZoom": 19,
+    "overviewMaxZoom": 16
+  },
+  "layout": {
+    "sidebar": "right",
+    "autoAdvancePhotos": true,
+    "photoIntervalSeconds": 6
+  },
+  "sections": [
+    {
+      "id": "nearby",
+      "title": "Nearby places",
+      "description": "Three close stops that can share an overview marker.",
+      "stopIds": [
+        "campus-one",
+        "campus-two",
+        "campus-three"
+      ]
+    },
+    {
+      "id": "wider-region",
+      "title": "Across the region",
+      "description": "Two farther destinations that stay separate in the regional overview.",
+      "stopIds": [
+        "western-place",
+        "northern-place"
+      ]
+    }
+  ],
+  "stops": [
+    {
+      "id": "campus-one",
+      "title": "A shared starting place",
+      "location": "Sample place 1",
+      "date": "Add a verified date or period",
+      "coordinates": [
+        36.1665,
+        -86.8045
+      ],
+      "text": "Write a short introduction to this place. These are demonstration stops, not a historical account.",
+      "readerNote": "Replace this sample text and verify the location before publishing.",
+      "photos": [
+        {
+          "id": "sample-photo-1",
+          "src": "media/sample-photo-1.svg",
+          "alt": "Abstract sample illustration 1",
+          "caption": "Sample illustration 1. Replace this with a photograph and an accurate caption.",
+          "kind": "Sample illustration",
+          "author": "Template sample artwork",
+          "license": "CC0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "sourceUrl": "",
+          "changes": "Original vector illustration supplied with this template."
+        },
+        {
+          "id": "sample-photo-2",
+          "src": "media/sample-photo-2.svg",
+          "alt": "Abstract sample illustration 2",
+          "caption": "Sample illustration 2. Replace this with a photograph and an accurate caption.",
+          "kind": "Sample illustration",
+          "author": "Template sample artwork",
+          "license": "CC0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "sourceUrl": "",
+          "changes": "Original vector illustration supplied with this template."
+        }
+      ],
+      "audio": [
+        {
+          "id": "demo-audio",
+          "title": "Demo audio: two-second tone",
+          "src": "media/demo-tone.wav",
+          "credit": "Template demonstration tone; replace with a narrated recording.",
+          "sourceUrl": ""
+        }
+      ],
+      "details": [
+        {
+          "heading": "More about this place",
+          "text": "Add the longer account here. Keep each section focused on a clear part of the story."
+        }
+      ],
+      "resources": [],
+      "overviewGroup": "campus"
+    },
+    {
+      "id": "campus-two",
+      "title": "Another nearby place",
+      "location": "Sample place 2",
+      "date": "Add a verified date or period",
+      "coordinates": [
+        36.1667,
+        -86.8042
+      ],
+      "text": "Write a short introduction to this place. These are demonstration stops, not a historical account.",
+      "readerNote": "Replace this sample text and verify the location before publishing.",
+      "photos": [
+        {
+          "id": "sample-photo-1",
+          "src": "media/sample-photo-1.svg",
+          "alt": "Abstract sample illustration 1",
+          "caption": "Sample illustration 1. Replace this with a photograph and an accurate caption.",
+          "kind": "Sample illustration",
+          "author": "Template sample artwork",
+          "license": "CC0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "sourceUrl": "",
+          "changes": "Original vector illustration supplied with this template."
+        },
+        {
+          "id": "sample-photo-2",
+          "src": "media/sample-photo-2.svg",
+          "alt": "Abstract sample illustration 2",
+          "caption": "Sample illustration 2. Replace this with a photograph and an accurate caption.",
+          "kind": "Sample illustration",
+          "author": "Template sample artwork",
+          "license": "CC0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "sourceUrl": "",
+          "changes": "Original vector illustration supplied with this template."
+        }
+      ],
+      "audio": [],
+      "details": [
+        {
+          "heading": "More about this place",
+          "text": "Add the longer account here. Keep each section focused on a clear part of the story."
+        }
+      ],
+      "resources": [],
+      "overviewGroup": "campus"
+    },
+    {
+      "id": "campus-three",
+      "title": "A third nearby place",
+      "location": "Sample place 3",
+      "date": "Add a verified date or period",
+      "coordinates": [
+        36.167,
+        -86.804
+      ],
+      "text": "Write a short introduction to this place. These are demonstration stops, not a historical account.",
+      "readerNote": "Replace this sample text and verify the location before publishing.",
+      "photos": [
+        {
+          "id": "sample-photo-1",
+          "src": "media/sample-photo-1.svg",
+          "alt": "Abstract sample illustration 1",
+          "caption": "Sample illustration 1. Replace this with a photograph and an accurate caption.",
+          "kind": "Sample illustration",
+          "author": "Template sample artwork",
+          "license": "CC0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "sourceUrl": "",
+          "changes": "Original vector illustration supplied with this template."
+        },
+        {
+          "id": "sample-photo-2",
+          "src": "media/sample-photo-2.svg",
+          "alt": "Abstract sample illustration 2",
+          "caption": "Sample illustration 2. Replace this with a photograph and an accurate caption.",
+          "kind": "Sample illustration",
+          "author": "Template sample artwork",
+          "license": "CC0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "sourceUrl": "",
+          "changes": "Original vector illustration supplied with this template."
+        }
+      ],
+      "audio": [],
+      "details": [
+        {
+          "heading": "More about this place",
+          "text": "Add the longer account here. Keep each section focused on a clear part of the story."
+        }
+      ],
+      "resources": [],
+      "overviewGroup": "campus"
+    },
+    {
+      "id": "western-place",
+      "title": "A western destination",
+      "location": "Sample place 4",
+      "date": "Add a verified date or period",
+      "coordinates": [
+        36.1667,
+        -86.8306
+      ],
+      "text": "Write a short introduction to this place. These are demonstration stops, not a historical account.",
+      "readerNote": "Replace this sample text and verify the location before publishing.",
+      "photos": [
+        {
+          "id": "sample-photo-1",
+          "src": "media/sample-photo-1.svg",
+          "alt": "Abstract sample illustration 1",
+          "caption": "Sample illustration 1. Replace this with a photograph and an accurate caption.",
+          "kind": "Sample illustration",
+          "author": "Template sample artwork",
+          "license": "CC0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "sourceUrl": "",
+          "changes": "Original vector illustration supplied with this template."
+        },
+        {
+          "id": "sample-photo-2",
+          "src": "media/sample-photo-2.svg",
+          "alt": "Abstract sample illustration 2",
+          "caption": "Sample illustration 2. Replace this with a photograph and an accurate caption.",
+          "kind": "Sample illustration",
+          "author": "Template sample artwork",
+          "license": "CC0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "sourceUrl": "",
+          "changes": "Original vector illustration supplied with this template."
+        }
+      ],
+      "audio": [],
+      "details": [
+        {
+          "heading": "More about this place",
+          "text": "Add the longer account here. Keep each section focused on a clear part of the story."
+        }
+      ],
+      "resources": []
+    },
+    {
+      "id": "northern-place",
+      "title": "A northern destination",
+      "location": "Sample place 5",
+      "date": "Add a verified date or period",
+      "coordinates": [
+        36.2026,
+        -86.7899
+      ],
+      "text": "Write a short introduction to this place. These are demonstration stops, not a historical account.",
+      "readerNote": "Replace this sample text and verify the location before publishing.",
+      "photos": [
+        {
+          "id": "sample-photo-1",
+          "src": "media/sample-photo-1.svg",
+          "alt": "Abstract sample illustration 1",
+          "caption": "Sample illustration 1. Replace this with a photograph and an accurate caption.",
+          "kind": "Sample illustration",
+          "author": "Template sample artwork",
+          "license": "CC0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "sourceUrl": "",
+          "changes": "Original vector illustration supplied with this template."
+        },
+        {
+          "id": "sample-photo-2",
+          "src": "media/sample-photo-2.svg",
+          "alt": "Abstract sample illustration 2",
+          "caption": "Sample illustration 2. Replace this with a photograph and an accurate caption.",
+          "kind": "Sample illustration",
+          "author": "Template sample artwork",
+          "license": "CC0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "sourceUrl": "",
+          "changes": "Original vector illustration supplied with this template."
+        }
+      ],
+      "audio": [],
+      "details": [
+        {
+          "heading": "More about this place",
+          "text": "Add the longer account here. Keep each section focused on a clear part of the story."
+        }
+      ],
+      "resources": []
+    }
+  ]
+}

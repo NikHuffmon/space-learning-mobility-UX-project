@@ -1,0 +1,1 @@
+Place your own photos and audio in this folder. The two sample SVG illustrations and demo tone are original template demonstration assets supplied under CC0. They do not depict historical events. Preserve appropriate source credits for replacement media.
